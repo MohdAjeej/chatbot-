@@ -1,0 +1,681 @@
+[
+  {
+    "id": "clinic-overview",
+    "topic": "About Spreading Smiles",
+    "keywords": [
+      "about",
+      "clinic",
+      "who are you",
+      "spreading smiles",
+      "overview"
+    ],
+    "content": "Spreading Smiles is a modern dental clinic in Noida with over 14 years of experience and 10,000+ patients treated. We offer advanced, gentle, and personalized dental care, transparent pricing with no hidden costs, and emergency dental services. We're rated 5 stars and also treat international patients from the USA, UK, Canada, Australia, UAE, Singapore, and Hong Kong.",
+    "image": null
+  },
+  {
+    "id": "doctor-profile",
+    "topic": "Our Dentist",
+    "keywords": [
+      "doctor",
+      "dentist",
+      "who is the dentist",
+      "qualification",
+      "experience",
+      "swati",
+      "singhal"
+    ],
+    "content": "Dr. Swati S. Singhal is the Chief Dentist and Founder of Spreading Smiles, with over 14 years of clinical excellence. She is known for her gentle, patient-first approach, combining advanced dental technology with compassionate care. She holds a 5.0 patient rating and has treated over 10,000 patients.",
+    "image": null
+  },
+  {
+    "id": "services-general",
+    "topic": "General Dentistry",
+    "keywords": [
+      "general dentistry",
+      "checkup",
+      "cleaning",
+      "preventive care",
+      "routine"
+    ],
+    "content": "We offer routine checkups, cleaning, and preventive care to keep your smile healthy, as part of our general dentistry services.",
+    "image": null
+  },
+  {
+    "id": "services-rootcanal",
+    "topic": "Root Canal Treatment",
+    "keywords": [
+      "root canal",
+      "rct",
+      "tooth pain",
+      "infection",
+      "nerve",
+      "single canal",
+      "molar",
+      "molar root canal"
+    ],
+    "content": "Our root canal treatment is a painless procedure to treat infections and preserve your natural tooth. Pricing: Root Canal (single canal) ₹8,000-₹15,000 (AUD 1,800-3,500 | GBP 400-900 | USD 700-1,500), Root Canal (molar) ₹15,000-₹25,000 (AUD 2,500-4,500 | GBP 700-1,500 | USD 1,200-2,500). Significantly lower than international rates.",
+    "image": null
+  },
+  {
+    "id": "services-implants",
+    "topic": "Dental Implants",
+    "keywords": [
+      "implant",
+      "implants",
+      "missing tooth",
+      "replace tooth",
+      "false tooth"
+    ],
+    "content": "We provide permanent, natural-looking dental implants to replace missing teeth. Single Tooth Implant costs ₹35,000-₹65,000 (AUD 4,500-7,000 | GBP 2,000-3,500 | USD 3,000-5,000) — up to 80% cheaper than in the USA, UK, Australia, Canada, or other countries.",
+    "image": null
+  },
+  {
+    "id": "services-braces",
+    "topic": "Braces & Aligners",
+    "keywords": [
+      "braces",
+      "aligners",
+      "invisible braces",
+      "orthodontic",
+      "crooked teeth",
+      "straighten teeth"
+    ],
+    "content": "We offer modern orthodontic solutions, including clear/invisible aligners, for perfectly aligned teeth. Clear aligner treatment costs $1,500-$4,000, compared to $3,500-$8,000 internationally.",
+    "image": null
+  },
+  {
+    "id": "services-whitening",
+    "topic": "Teeth Whitening",
+    "keywords": [
+      "whitening",
+      "white teeth",
+      "stains",
+      "bright smile",
+      "cosmetic"
+    ],
+    "content": "We offer safe and effective teeth whitening treatments for a brighter smile. Our teeth whitening is one of our most popular treatments, with patients reporting excellent results in a clean, modern clinic environment.",
+    "image": null
+  },
+  {
+    "id": "services-smile-designing",
+    "topic": "Smile Designing",
+    "keywords": [
+      "smile design",
+      "smile makeover",
+      "smile transformation"
+    ],
+    "content": "We offer customized smile transformations tailored to your personality and facial features, combining multiple cosmetic treatments for a complete smile makeover.",
+    "image": null
+  },
+  {
+    "id": "services-pediatric",
+    "topic": "Pediatric Dentistry",
+    "keywords": [
+      "kids",
+      "children",
+      "pediatric",
+      "child dentist",
+      "baby teeth"
+    ],
+    "content": "We provide gentle, child-friendly dental care in a comfortable environment. Dr. Swati is known for being especially gentle and patient with children, making us a popular choice for family dental care.",
+    "image": null
+  },
+  {
+    "id": "services-cosmetic",
+    "topic": "Cosmetic Dentistry",
+    "keywords": [
+      "cosmetic dentistry",
+      "veneers",
+      "bonding",
+      "aesthetic"
+    ],
+    "content": "We enhance smiles with veneers, bonding, and other aesthetic dental treatments. Dental veneers cost $120-$300 per tooth, compared to $900-$2,500 in the USA, UK, and other countries.",
+    "image": null
+  },
+  {
+    "id": "pricing-crowns",
+    "topic": "Dental Crown Pricing",
+    "keywords": [
+      "crown",
+      "crowns",
+      "cap",
+      "dental crown cost",
+      "zirconia",
+      "zirconia crown"
+    ],
+    "content": "Zirconia Crown at our clinic costs ₹12,000-₹20,000 (AUD 1,800-3,000 | GBP 500-1,200 | USD 1,000-2,000), compared to much higher prices internationally — a significant saving without compromising on quality.",
+    "image": null
+  },
+  {
+    "id": "pricing-wisdom-tooth",
+    "topic": "Wisdom Tooth Removal",
+    "keywords": [
+      "wisdom tooth",
+      "wisdom teeth removal",
+      "extraction"
+    ],
+    "content": "Wisdom tooth removal at our clinic costs $40-$150, compared to $250-$1,000 internationally.",
+    "image": null
+  },
+  {
+    "id": "pricing-full-mouth",
+    "topic": "Full Mouth Rehabilitation",
+    "keywords": [
+      "full mouth",
+      "rehabilitation",
+      "smile reconstruction",
+      "complete smile"
+    ],
+    "content": "Complete smile reconstruction / Full Mouth Rehabilitation costs ₹3L-₹8L (varies) (AUD 40,000-80,000 | GBP 15,000-40,000 | USD 25,000-60,000) at our clinic, compared to much higher prices internationally.",
+    "image": null
+  },
+  {
+    "id": "clinic-hours-location",
+    "topic": "Clinic Hours & Location",
+    "keywords": [
+      "hours",
+      "timing",
+      "open",
+      "location",
+      "address",
+      "where are you"
+    ],
+    "content": "We are open Monday-Saturday, 10:00 AM to 8:00 PM. Sunday is by appointment only. We're located at Wave City Centre, Sector 25, Noida, Uttar Pradesh, India.",
+    "image": null
+  },
+  {
+    "id": "clinic-contact",
+    "topic": "Contact Information",
+    "keywords": [
+      "contact",
+      "phone",
+      "call",
+      "whatsapp",
+      "email",
+      "book appointment"
+    ],
+    "content": "You can reach us by phone or WhatsApp at +91 95600 35488, or book an appointment through our website contact form. We offer same-day appointments, emergency dental services, and a free consultation for new patients.",
+    "image": null
+  },
+  {
+    "id": "international-patients",
+    "topic": "International Patients",
+    "keywords": [
+      "international",
+      "foreign patients",
+      "abroad",
+      "travel",
+      "dental tourism"
+    ],
+    "content": "We regularly treat international patients from the USA, UK, Canada, Australia, UAE, Singapore, and Hong Kong, who save up to 80% on dental treatments compared to their home countries while enjoying the same quality of care.",
+    "image": null
+  },
+  {
+    "id": "why-choose-us",
+    "topic": "Why Choose Us",
+    "keywords": [
+      "why choose",
+      "insurance",
+      "payment",
+      "emergency"
+    ],
+    "content": "Same-day appointments are available, along with emergency dental services, accepted insurance, easy payment options, and a free consultation for new patients.",
+    "image": null
+  },
+  {
+    "id": "ojas-overview",
+    "topic": "About OJAS Himalayan Herbs",
+    "keywords": [
+      "ojas",
+      "himalayan herbs",
+      "about products",
+      "ayurvedic",
+      "wellness brand"
+    ],
+    "content": "OJAS Himalayan Herbs is an Ayurvedic wellness brand offering natural herbal supplements, honey, and aromatherapy kits inspired by traditional Himalayan Ayurveda. Products are formulated by blending traditional Ayurvedic knowledge with modern scientific research, using ethically sourced Himalayan ingredients.",
+    "image": null
+  },
+  {
+    "id": "ojas-founder",
+    "topic": "OJAS Founder",
+    "keywords": [
+      "founder",
+      "ceo",
+      "who makes ojas",
+      "swati singhal"
+    ],
+    "content": "Dr. Swati Singhal is the Founder & CEO of OJAS Himalayan Herbs. Inspired by the purity of the Himalayas, she leads the brand with a focus on ethical sourcing, holistic healing, and product authenticity, blending traditional Ayurvedic knowledge with modern research.",
+    "image": null
+  },
+  {
+    "id": "product-immunity-booster",
+    "topic": "Immunity Booster",
+    "keywords": [
+      "immunity booster",
+      "immunity",
+      "immune system",
+      "resistance",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Immunity Booster is priced at ₹350 (discounted from ₹500). Developed in collaboration with IHBT Palampur, it's a blend of Himalayan herbs and nutrients that helps enhance natural immunity, support respiratory health, boost stamina, and provide antioxidant protection. 100% natural with no artificial additives.",
+    "image": {
+      "url": "/images/immunity-booster.jpeg",
+      "alt": "OJAS Immunity Booster box with tea sachets, honey, and spices"
+    }
+  },
+  {
+    "id": "product-multi-flora-honey",
+    "topic": "Multi Flora Forest Honey",
+    "keywords": [
+      "multi flora honey",
+      "multiflora honey",
+      "forest honey",
+      "wildflower honey",
+      "natural sweetener",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Multi Flora Forest Honey is priced at ₹299 (discounted from ₹599). It's raw, unprocessed honey sourced from wildflowers deep in the Himalayan forests — a natural immunity booster rich in antioxidants, useful for soothing sore throats, aiding digestion, and as a healthy alternative to refined sugar.",
+    "image": {
+      "url": "/images/multiflora-honey.jpeg",
+      "alt": "OJAS Multiflora Honey jar"
+    }
+  },
+  {
+    "id": "product-breathe-pure-men",
+    "topic": "Breathe Pure Aroma Therapy Kit for Men",
+    "keywords": [
+      "aroma therapy",
+      "breathe pure",
+      "essential oils",
+      "men's wellness kit",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Breathe Pure Aroma Therapy Kit for Men is priced at ₹750 (discounted from ₹950). Made with pure Himalayan essential oils in masculine, grounding fragrances, it helps relieve stress, promote focus and calmness, and boost energy. 100% natural with no synthetic fragrances.",
+    "image": {
+      "url": "/images/breathe-pure-men.jpeg",
+      "alt": "OJAS Breathe Pure Aromatherapy Kit for Men, navy box with roll-on oils"
+    }
+  },
+  {
+    "id": "product-kesar-honey",
+    "topic": "Kesar Honey",
+    "keywords": [
+      "kesar honey",
+      "saffron honey",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Kesar (Saffron) Honey is priced at ₹349 (discounted from ₹699). Saffron-infused honey is traditionally valued in Ayurveda for its antioxidant properties and is often used as a gentle daily wellness tonic, adding a distinct aroma and flavor to plain honey.",
+    "image": {
+      "url": "/images/kesar-honey.jpeg",
+      "alt": "OJAS Kesar (Saffron) Honey jar"
+    }
+  },
+  {
+    "id": "product-jamun-honey",
+    "topic": "Jamun Honey",
+    "keywords": [
+      "jamun honey",
+      "black plum honey",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Jamun Honey is priced at ₹349 (discounted from ₹699). Jamun (Indian blackberry) is traditionally associated in Ayurveda with supporting healthy blood sugar levels and digestion, making this honey a popular choice for those mindful of their sugar intake.",
+    "image": {
+      "url": "/images/jamun-honey.jpeg",
+      "alt": "OJAS Jamun Honey jar"
+    }
+  },
+  {
+    "id": "product-acacia-honey",
+    "topic": "Acacia Honey",
+    "keywords": [
+      "acacia honey",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Acacia Honey is priced at ₹299 (discounted from ₹599). Acacia honey is known for its light color, mild flavor, and slower crystallization, making it a popular everyday honey choice, including for children.",
+    "image": {
+      "url": "/images/acacia-honey.jpeg",
+      "alt": "OJAS Acacia Honey jar"
+    }
+  },
+  {
+    "id": "product-ajwain-honey",
+    "topic": "Ajwain Honey",
+    "keywords": [
+      "ajwain honey",
+      "carom seed honey",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Ajwain Honey is priced at ₹299 (discounted from ₹599). Ajwain (carom seeds) is traditionally used in Ayurveda to support digestion and relieve bloating, making this honey a common after-meal remedy.",
+    "image": {
+      "url": "/images/ajwain-honey.jpeg",
+      "alt": "OJAS Ajwain Honey jar"
+    }
+  },
+  {
+    "id": "product-fennel-honey",
+    "topic": "Fennel Honey",
+    "keywords": [
+      "fennel honey",
+      "saunf honey",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Fennel Honey is priced at ₹299 (discounted from ₹599). Fennel (saunf) is traditionally used to aid digestion and freshen breath, making this honey a popular after-meal choice.",
+    "image": {
+      "url": "/images/fennel-honey.jpeg",
+      "alt": "OJAS Fennel Honey jar"
+    }
+  },
+  {
+    "id": "product-breathe-pure-women",
+    "topic": "Breathe Pure Aroma Therapy Kit for Women",
+    "keywords": [
+      "aroma therapy women",
+      "breathe pure women",
+      "essential oils women",
+      "products",
+      "ojas products",
+      "show me products"
+    ],
+    "content": "OJAS Breathe Pure Aroma Therapy Kit for Women is priced at ₹750 (discounted from ₹900). Like the men's version, it uses pure Himalayan essential oils to help relieve stress and promote relaxation, with fragrances curated for women.",
+    "image": {
+      "url": "/images/breathe-pure-women.jpeg",
+      "alt": "OJAS Breathe Pure Aromatherapy Kit for Women, pink box with roll-on oils"
+    }
+  },
+  {
+    "id": "ojas-ingredients",
+    "topic": "Key Ayurvedic Ingredients",
+    "keywords": [
+      "ginger",
+      "turmeric",
+      "ashwagandha",
+      "cinnamon",
+      "lavender",
+      "ingredients",
+      "herbs used"
+    ],
+    "content": "Our products are formulated with key Ayurvedic ingredients including Ginger (digestion, immunity, anti-inflammatory), Turmeric (anti-inflammatory, joint health), Ashwagandha (stress relief, stamina, hormonal balance), Cinnamon (blood sugar regulation, heart health), Lavender (stress relief, better sleep), Lemon (detox, immunity), Kalonji/Black Seed (immunity, metabolism), and Black Pepper (digestion, nutrient absorption).",
+    "image": null
+  },
+  {
+    "id": "offer-referral-program",
+    "topic": "Refer a Smile Referral Program",
+    "keywords": [
+      "refer",
+      "referral",
+      "refer a friend",
+      "refer someone",
+      "referral program",
+      "refer a smile",
+      "earn a smile",
+      "bring a friend",
+      "invite a friend",
+      "recommend us",
+      "reward for referring",
+      "earn reward",
+      "spread the word",
+      "tell a friend",
+      "know someone",
+      "get a reward",
+      "what do i get"
+    ],
+    "content": "Our 'Refer a Smile, Earn a Smile' program rewards you for sharing us with friends, family, colleagues, or anyone else. Share our details → they book an appointment → they complete treatment → you earn a gift. Rewards scale with how many people you refer: refer 1 patient and get a ₹2,000 gift voucher, refer 2 and get a smart watch, refer 3 and get a weekend getaway voucher. Terms & conditions apply. Reach us at +91 95600 35488 or visit https://ihp.ind.in/Spreading_Smiles/ to refer someone.",
+    "image": {
+      "url": "/images/refer-a-smile.png",
+      "alt": "Refer a Smile, Earn a Smile — referral program rewards flyer"
+    }
+  },
+  {
+    "id": "offer-hotel-upgrade",
+    "topic": "Complimentary Hotel Upgrade for International Patients",
+    "keywords": [
+      "hotel",
+      "stay",
+      "accommodation",
+      "hotel upgrade",
+      "where to stay",
+      "lodging",
+      "travel accommodation",
+      "upgrade my stay",
+      "recovery stay",
+      "deluxe room"
+    ],
+    "content": "For international and out-of-town patients, we offer a complimentary hotel upgrade with your dental treatment — from a standard room to a deluxe room or better, at carefully selected premium hotel partners, at no extra cost. It's designed to give you a more comfortable stay and faster recovery while you're here for treatment. How it works: you choose your dental treatment, we take care of the rest, you enjoy the complimentary hotel upgrade, and you heal in comfort.",
+    "image": {
+      "url": "/images/hotel-upgrade-offer.png",
+      "alt": "You Travel For Your Smile, We Upgrade Your Stay — complimentary hotel upgrade offer"
+    }
+  },
+  {
+    "id": "offer-family-free-checkup",
+    "topic": "Family Free Consultation Offer",
+    "keywords": [
+      "family offer",
+      "family gets care",
+      "get treated your family",
+      "free consultation family",
+      "bring family",
+      "family checkup",
+      "spouse checkup",
+      "family member free",
+      "free checkup for family",
+      "family free consultation",
+      "bring my mom",
+      "bring my dad",
+      "my wife",
+      "my husband",
+      "my parent",
+      "my spouse",
+      "my sibling",
+      "come with me",
+      "bring along"
+    ],
+    "content": "With our 'Get Treated, Your Family Gets Care' offer, when you complete any dental treatment with us, one family member — your spouse, parent, child, sibling, or any relative — gets a completely FREE consultation & check-up. This includes a detailed oral examination, a digital X-ray (if required), an oral health report, and expert advice with a treatment plan, all at no cost.",
+    "image": {
+      "url": "/images/family-free-checkup-offer.png",
+      "alt": "Your Smile, Our Promise — get treated, your family gets a free consultation and check-up"
+    }
+  },
+  {
+    "id": "offer-smile-for-a-smile",
+    "topic": "Smile For A Smile Charity Campaign",
+    "keywords": [
+      "smile for a smile",
+      "underprivileged children",
+      "charity",
+      "children free dental care",
+      "give back",
+      "social impact",
+      "campaign impact",
+      "smile impact certificate",
+      "donate",
+      "charitable",
+      "help children",
+      "changing lives"
+    ],
+    "content": "Through our 'Smile For A Smile' initiative, one smile can change three more: for every dental treatment you choose with us, 3 underprivileged children receive free dental care (a check-up, oral hygiene education, dental cleaning where included, basic treatment as clinically needed, and a healthy smile kit). You'll receive a personalized Smile Impact Certificate showing your impact. So far the campaign has supported 128+ international patients and treated 384+ children (updated monthly).",
+    "image": {
+      "url": "/images/smile-for-a-smile-campaign.png",
+      "alt": "Smile For A Smile — for every treatment you choose, 3 underprivileged children receive free dental care"
+    }
+  },
+  {
+    "id": "gift-wellness-hamper",
+    "topic": "OJAS Wellness Gift Hamper",
+    "keywords": [
+      "gift hamper",
+      "gift box",
+      "gift set",
+      "corporate gift",
+      "wellness gift",
+      "hamper",
+      "gifting",
+      "present idea",
+      "gift for someone",
+      "return gift"
+    ],
+    "content": "Our OJAS Wellness Gift Hamper is a curated wooden gift crate featuring a Breathe Pure Aromatherapy kit, Himalayan Pure Honey, Himalayan Fruit & Nut, and decorative scented candles, beautifully packaged with ribbons and flowers. It's a popular choice for corporate gifting, festive occasions, or as a thoughtful wellness present. Contact us for current pricing and customization options.",
+    "image": {
+      "url": "/images/wellness-gift-hamper.jpeg",
+      "alt": "OJAS Wellness Gift Hamper wooden crate with aromatherapy, honey, fruit and nut, and candles"
+    }
+  },
+  {
+    "id": "gift-token-of-love",
+    "topic": "Token of Love Romantic Gift Box",
+    "keywords": [
+      "token of love",
+      "romantic gift",
+      "valentine gift",
+      "anniversary gift",
+      "gift for wife",
+      "gift for husband",
+      "gift for girlfriend",
+      "love gift",
+      "heart gift box",
+      "couple gift"
+    ],
+    "content": "Our 'Token of Love' gift box (MRP ₹1,150) is a romantic gift option: a wooden gift box featuring a pink Breathe Pure Aromatherapy box, an Immunity Booster pack, and a scented candle, wrapped in tulle with a rose — a thoughtful choice for anniversaries, Valentine's Day, or any romantic occasion.",
+    "image": {
+      "url": "/images/token-of-love-box.jpeg",
+      "alt": "Token of Love wooden gift box with Breathe Pure, Immunity Booster, and a scented candle, MRP Rs. 1150"
+    }
+  },
+  {
+    "id": "gift-deluxe-wellness-hamper",
+    "topic": "OJAS Deluxe His & Hers Wellness Hamper",
+    "keywords": [
+      "deluxe hamper",
+      "premium gift hamper",
+      "his and hers gift",
+      "couple wellness gift",
+      "large gift hamper",
+      "family gift hamper",
+      "wellness gift set",
+      "corporate hamper"
+    ],
+    "content": "Our Deluxe Wellness Hamper is our most complete gift hamper, featuring both the Breathe Pure Aromatherapy kit for Women (pink) and for Men (navy), an Immunity Booster pack, Himalayan Roasted Cashews, Himalayan Fruit & Nut, Himalayan Pure Honey, and decorative candles, all beautifully packaged in a wooden crate. It's ideal for couples, families, or premium corporate gifting. Contact us for current pricing.",
+    "image": {
+      "url": "/images/deluxe-wellness-hamper.jpeg",
+      "alt": "OJAS Deluxe Wellness Hamper with his and hers Breathe Pure kits, Immunity Booster, cashews, fruit and nut, and honey"
+    }
+  },
+  {
+    "id": "gift-festive-cashew-honey-caddy",
+    "topic": "Festive Cashew, Honey & Chocolate Gift Caddy",
+    "keywords": [
+      "festive gift",
+      "diwali gift",
+      "corporate gift caddy",
+      "cashew gift",
+      "chocolate gift",
+      "gift caddy",
+      "dry fruit gift",
+      "festival hamper"
+    ],
+    "content": "Our Festive Gift Caddy features a decorative Pichwai-style wooden caddy holding two jars of Himalayan Roasted Cashews, a jar of Himalayan Pure Honey, and Himalayan Gourmet Chocolates — a popular choice for festive and corporate gifting occasions like Diwali. Contact us for current pricing.",
+    "image": {
+      "url": "/images/festive-cashew-honey-caddy.jpeg",
+      "alt": "Festive Pichwai-style wooden gift caddy with roasted cashews, pure honey, and gourmet chocolates"
+    }
+  },
+  {
+    "id": "gift-honey-variety-basket",
+    "topic": "Himalayan Honey Variety Gift Basket",
+    "keywords": [
+      "honey variety",
+      "honey sampler",
+      "honey gift basket",
+      "honey collection",
+      "try all honey",
+      "honey tasting set",
+      "mini honey jars",
+      "honey gift set"
+    ],
+    "content": "Our Himalayan Honey Variety Gift Basket is a woven basket featuring six mini jars of our signature honey flavors — Ajwain, Jamun, Kesar, Fennel, Multiflora, and Acacia — letting recipients sample our full honey range in one gift. A great option for gifting or for anyone who can't decide on just one flavor. Contact us for current pricing.",
+    "image": {
+      "url": "/images/honey-variety-basket.jpeg",
+      "alt": "Woven basket with six mini jars of OJAS honey: Ajwain, Jamun, Kesar, Fennel, Multiflora, and Acacia"
+    }
+  },
+  {
+    "id": "gift-honey-box-4bottle",
+    "topic": "OJAS Himalayan Honey Gift Box (4 x 125g)",
+    "keywords": [
+      "honey gift box",
+      "premium honey box",
+      "4 bottle honey",
+      "honey hamper box",
+      "elegant honey packaging",
+      "honey gift set premium"
+    ],
+    "content": "Our premium OJAS Himalayan Honey Gift Box holds four 125g honey bottles in a rigid magnetic-closure box with a matte, gold-foil finish and a secure die-cut insert. Available in four pastel color options: Mint Green, Lavender, Peach, and Sage Beige. A polished, ready-to-gift presentation of our honey range. Contact us for current pricing and to choose your bottle flavors and box color.",
+    "image": {
+      "url": "/images/honey-gift-box-4bottle.jpeg",
+      "alt": "OJAS Himalayan Honey Gift Box holding four 125g honey bottles, shown in pastel color options"
+    }
+  },
+  {
+    "id": "gift-honey-box-single",
+    "topic": "OJAS Himalayan Honey Gift Box (Single 125g)",
+    "keywords": [
+      "single honey gift box",
+      "honey gift box small",
+      "one bottle honey gift",
+      "individual honey gift",
+      "premium honey packaging"
+    ],
+    "content": "Our single-bottle OJAS Himalayan Honey Gift Box holds one 125g honey bottle in a rigid magnetic-closure box with a matte, gold-foil finish. Available in four pastel color options: Mint Green, Lavender, Peach, and Sage Beige. A neat, elegant option for individual gifting. Contact us for current pricing and to choose your honey flavor and box color.",
+    "image": {
+      "url": "/images/honey-gift-box-single.jpeg",
+      "alt": "OJAS single 125g Himalayan Honey premium gift box, shown in pastel color options"
+    }
+  },
+  {
+    "id": "gift-sweetness-of-himalayas",
+    "topic": "Sweetness of Himalayas Gift Caddy",
+    "keywords": [
+      "sweetness of himalayas",
+      "dry fruit gift",
+      "nuts gift box",
+      "festive nuts gift",
+      "gift caddy nuts",
+      "corporate nuts gift"
+    ],
+    "content": "Our 'Sweetness of Himalayas' gift caddy is a decorative Pichwai-style wooden box holding two jars of specialty roasted/coated nuts, tied with ribbon and tags naming the gift. A popular festive and corporate gifting option. Contact us for current pricing.",
+    "image": {
+      "url": "/images/sweetness-of-himalayas.jpeg",
+      "alt": "Sweetness of Himalayas Pichwai-style wooden gift caddy with two jars of specialty nuts"
+    }
+  },
+  {
+    "id": "ojas-contact",
+    "topic": "OJAS Contact & Location",
+    "keywords": [
+      "ojas contact",
+      "ojas phone",
+      "ojas email",
+      "ojas address",
+      "wholesale",
+      "distributor"
+    ],
+    "content": "OJAS Himalayan Herbs is based in Sector 32, Wave City Center, Noida, Uttar Pradesh, 201301 (Delhi-NCR), and ships products across the globe. Contact by phone at +91-9560035488, Monday-Friday 8:30 AM-5:30 PM. For partnerships, collaborations, bulk orders, or distributorship inquiries, contact Dr. Swati directly via the website contact form.",
+    "image": null
+  }
+]
