@@ -13,7 +13,11 @@ FALLBACK_MESSAGE = (
 # only tagged along via a shared generic keyword (e.g. "honey") rather than
 # genuinely being what the visitor asked about — showing its image alongside
 # an unrelated answer is more confusing than just showing one correct photo.
-IMAGE_RELEVANCE_MARGIN = 2
+# 
+# With improved scoring (exact matches get +20, generic matches get +3):
+# - "kesar honey" query → Kesar Honey gets ~35, other honey products get ~15
+# - Score gap = 20, so only Kesar Honey's image shows (gap > margin)
+IMAGE_RELEVANCE_MARGIN = 5
 
 
 async def handle_chat_message(

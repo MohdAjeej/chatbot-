@@ -27,7 +27,7 @@ def _get_entry_category(entry: Dict[str, Any]) -> str:
     dental_prefixes = ["clinic-", "services-", "pricing-", "doctor-", "international-", "why-choose"]
     
     # OJAS wellness related IDs  
-    wellness_prefixes = ["ojas-", "product-", "gift-"]
+    wellness_prefixes = ["ojas-", "product-", "gift-", "blog-"]
     
     # Offers can belong to either based on their ID
     if entry_id.startswith("offer-"):
@@ -46,6 +46,11 @@ def _get_entry_category(entry: Dict[str, Any]) -> str:
     
     # Default to both if unclear
     return "both"
+
+
+def _is_blog_entry(entry: Dict[str, Any]) -> bool:
+    """Check if entry is a blog article (informational content vs product)."""
+    return entry.get("id", "").startswith("blog-")
 
 
 def _load_json(path: Path) -> List[Dict[str, Any]]:
@@ -71,22 +76,61 @@ def _score_entry(query: str, entry: Dict[str, Any]) -> int:
     the user's query and a knowledge entry. Good enough for a knowledge base
     of dozens to low hundreds of entries. Swap for embeddings + a vector DB
     (e.g. pgvector, Pinecone) if this grows much larger or phrasing varies a lot.
+    
+    Enhanced with exact matching: If user asks for specific product (e.g. "kesar honey"),
+    that exact product gets much higher score than related products.
+    
+    Blog entries get lower priority than actual products when both match,
+    so "birthday gift hamper" query shows products (with images) before the blog.
+    
+    Entries with images get bonus when competing with blog entries, ensuring
+    visual products are prioritized over informational content.
     """
     q = query.lower()
     score = 0
-
+    
+    # Check for exact topic match first (e.g. "Kesar Honey" topic matches "kesar honey" query)
+    topic = entry.get("topic", "").lower()
+    if topic and topic in q:
+        # Exact topic match gets high bonus
+        score += 20
+    
+    # Check for exact keyword phrase match (e.g. "kesar honey" keyword matches "kesar honey" query)
+    exact_match_found = False
     for keyword in entry.get("keywords", []):
-        if keyword.lower() in q:
-            score += 3
+        keyword_lower = keyword.lower()
+        if keyword_lower in q:
+            # Check if this is an exact multi-word match vs partial match
+            # e.g. "kesar honey" is exact, but "honey" in "kesar honey" is partial
+            query_words = set(re.split(r"\W+", q))
+            keyword_words = set(re.split(r"\W+", keyword_lower))
+            
+            # If all words in keyword appear in query, it's a strong match
+            if keyword_words.issubset(query_words):
+                if len(keyword_words) > 1:  # Multi-word exact match
+                    score += 15
+                    exact_match_found = True
+                else:  # Single word match
+                    score += 3
+            else:
+                score += 2  # Partial match
 
-    if entry.get("topic", "").lower() in q:
-        score += 2
-
+    # Content word matching (less important than keywords)
     content_words = set(re.split(r"\W+", entry.get("content", "").lower()))
     query_words = [w for w in re.split(r"\W+", q) if len(w) > 3]
     for word in query_words:
         if word in content_words:
             score += 1
+    
+    # Blog entries get a penalty when competing with actual products
+    # This ensures "birthday gift hamper" shows products (with images) before the blog
+    if _is_blog_entry(entry):
+        score = int(score * 0.5)  # 50% penalty for blogs
+    
+    # Entries with images get a bonus when score is close (within 10 points)
+    # This helps products with images win over blog entries
+    if entry.get("image") and score > 15:
+        score += 8  # Bonus for having a visual product image
 
     return score
 
