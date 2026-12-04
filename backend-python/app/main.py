@@ -10,6 +10,7 @@ from slowapi.errors import RateLimitExceeded
 
 from app.rate_limiter import limiter
 from app.routes.chat_route import router as chat_router
+from app.routes.monitoring_route import router as monitoring_router  # ⭐ NEW
 from app.scheduler import start_background_crawl
 
 app = FastAPI(title="Dental Chatbot Backend")
@@ -18,6 +19,9 @@ app = FastAPI(title="Dental Chatbot Backend")
 @app.on_event("startup")
 async def on_startup():
     start_background_crawl()
+    # Initialize database
+    from app.database import init_db
+    init_db()
 
 # Only allow requests from your WordPress site's domain.
 allowed_origin = os.getenv("ALLOWED_ORIGIN", "*")
@@ -40,6 +44,7 @@ async def health():
 
 
 app.include_router(chat_router, prefix="/api")
+app.include_router(monitoring_router, prefix="/api")  # ⭐ NEW: Monitoring routes
 
 
 if __name__ == "__main__":
