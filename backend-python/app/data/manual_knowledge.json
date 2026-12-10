@@ -284,11 +284,13 @@
       "know someone",
       "get a reward",
       "get a gift",
-      "what do i get"
+      "what do i get",
+      "referral offer",
+      "referral rewards"
     ],
     "content": "Our 'Refer a Smile, Earn a Smile' program rewards you for sharing us with friends, family, colleagues, or anyone else. Share our details → they book an appointment → they complete treatment → you earn a gift. Rewards scale with how many people you refer: refer 1 patient and get a ₹2,000 gift voucher, refer 2 and get a smart watch, refer 3 and get a weekend getaway voucher. Terms & conditions apply. Reach us at +91 95600 35488 or visit https://ihp.ind.in/Spreading_Smiles/ to refer someone.",
     "image": {
-      "url": "/images/refer-a-smile.png",
+      "url": "https://ihp.ind.in/images/refer-a-smile.png",
       "alt": "Refer a Smile, Earn a Smile — referral program rewards flyer"
     }
   },
@@ -310,11 +312,14 @@
       "travel accommodation",
       "upgrade my stay",
       "recovery stay",
-      "deluxe room"
+      "deluxe room",
+      "hotel upgrade offer",
+      "complimentary hotel upgrade",
+      "free hotel upgrade"
     ],
     "content": "For international and out-of-town patients, we offer a complimentary hotel upgrade with your dental treatment — from a standard room to a deluxe room or better, at carefully selected premium hotel partners, at no extra cost. It's designed to give you a more comfortable stay and faster recovery while you're here for treatment. How it works: you choose your dental treatment, we take care of the rest, you enjoy the complimentary hotel upgrade, and you heal in comfort.",
     "image": {
-      "url": "/images/hotel-upgrade-offer.png",
+      "url": "https://ihp.ind.in/images/hotel-upgrade-offer.png",
       "alt": "You Travel For Your Smile, We Upgrade Your Stay — complimentary hotel upgrade offer"
     }
   },
@@ -345,11 +350,15 @@
       "my spouse",
       "my sibling",
       "come with me",
-      "bring along"
+      "bring along",
+      "family free checkup",
+      "family free checkup offer",
+      "free family checkup",
+      "free family consultation"
     ],
     "content": "With our 'Get Treated, Your Family Gets Care' offer, when you complete any dental treatment with us, one family member — your spouse, parent, child, sibling, or any relative — gets a completely FREE consultation & check-up. This includes a detailed oral examination, a digital X-ray (if required), an oral health report, and expert advice with a treatment plan, all at no cost.",
     "image": {
-      "url": "/images/family-free-checkup-offer.png",
+      "url": "https://ihp.ind.in/images/family-free-checkup-offer.png",
       "alt": "Your Smile, Our Promise — get treated, your family gets a free consultation and check-up"
     }
   },
@@ -373,11 +382,13 @@
       "donate",
       "charitable",
       "help children",
-      "changing lives"
+      "changing lives",
+      "smile for a smile campaign",
+      "charity campaign"
     ],
     "content": "Through our 'Smile For A Smile' initiative, one smile can change three more: for every dental treatment you choose with us, 3 underprivileged children receive free dental care (a check-up, oral hygiene education, dental cleaning where included, basic treatment as clinically needed, and a healthy smile kit). You'll receive a personalized Smile Impact Certificate showing your impact. So far the campaign has supported 128+ international patients and treated 384+ children (updated monthly).",
     "image": {
-      "url": "/images/smile-for-a-smile-campaign.png",
+      "url": "https://ihp.ind.in/images/smile-for-a-smile-campaign.png",
       "alt": "Smile For A Smile — for every treatment you choose, 3 underprivileged children receive free dental care"
     }
   },
@@ -398,7 +409,7 @@
     ],
     "content": "Our OJAS Wellness Gift Hamper is a curated wooden gift crate featuring a Breathe Pure Aromatherapy kit, Himalayan Pure Honey, Himalayan Fruit & Nut, and decorative scented candles, beautifully packaged with ribbons and flowers. It's a popular choice for corporate gifting, festive occasions, or as a thoughtful wellness present. Contact us for current pricing and customization options.",
     "image": {
-      "url": "/images/wellness-gift-hamper.jpeg",
+      "url": "https://ihp.ind.in/images/wellness-gift-hamper.jpeg",
       "alt": "OJAS Wellness Gift Hamper wooden crate with aromatherapy, honey, fruit and nut, and candles"
     }
   },
@@ -419,7 +430,7 @@
     ],
     "content": "Our 'Token of Love' gift box (MRP ₹1,150) is a romantic gift option: a wooden gift box featuring a pink Breathe Pure Aromatherapy box, an Immunity Booster pack, and a scented candle, wrapped in tulle with a rose — a thoughtful choice for anniversaries, Valentine's Day, or any romantic occasion.",
     "image": {
-      "url": "/images/token-of-love-box.jpeg",
+      "url": "https://ihp.ind.in/images/token-of-love-box.jpeg",
       "alt": "Token of Love wooden gift box with Breathe Pure, Immunity Booster, and a scented candle, MRP Rs. 1150"
     }
   },
@@ -438,7 +449,7 @@
     ],
     "content": "Our Deluxe Wellness Hamper is our most complete gift hamper, featuring both the Breathe Pure Aromatherapy kit for Women (pink) and for Men (navy), an Immunity Booster pack, Himalayan Roasted Cashews, Himalayan Fruit & Nut, Himalayan Pure Honey, and decorative candles, all beautifully packaged in a wooden crate. It's ideal for couples, families, or premium corporate gifting. Contact us for current pricing.",
     "image": {
-      "url": "/images/deluxe-wellness-hamper.jpeg",
+      "url": "https://ihp.ind.in/images/deluxe-wellness-hamper.jpeg",
       "alt": "OJAS Deluxe Wellness Hamper with his and hers Breathe Pure kits, Immunity Booster, cashews, fruit and nut, and honey"
     }
   },
@@ -457,7 +468,7 @@
     ],
     "content": "Our Festive Gift Caddy features a decorative Pichwai-style wooden caddy holding two jars of Himalayan Roasted Cashews, a jar of Himalayan Pure Honey, and Himalayan Gourmet Chocolates — a popular choice for festive and corporate gifting occasions like Diwali. Contact us for current pricing.",
     "image": {
-      "url": "/images/festive-cashew-honey-caddy.jpeg",
+      "url": "https://ihp.ind.in/images/festive-cashew-honey-caddy.jpeg",
       "alt": "Festive Pichwai-style wooden gift caddy with roasted cashews, pure honey, and gourmet chocolates"
     }
   },
@@ -476,7 +487,7 @@
     ],
     "content": "Our Himalayan Honey Variety Gift Basket is a woven basket featuring six mini jars of our signature honey flavors — Ajwain, Jamun, Kesar, Fennel, Multiflora, and Acacia — letting recipients sample our full honey range in one gift. A great option for gifting or for anyone who can't decide on just one flavor. Contact us for current pricing.",
     "image": {
-      "url": "/images/honey-variety-basket.jpeg",
+      "url": "https://ihp.ind.in/images/honey-variety-basket.jpeg",
       "alt": "Woven basket with six mini jars of OJAS honey: Ajwain, Jamun, Kesar, Fennel, Multiflora, and Acacia"
     }
   },
@@ -493,7 +504,7 @@
     ],
     "content": "Our premium OJAS Himalayan Honey Gift Box holds four 125g honey bottles in a rigid magnetic-closure box with a matte, gold-foil finish and a secure die-cut insert. Available in four pastel color options: Mint Green, Lavender, Peach, and Sage Beige. A polished, ready-to-gift presentation of our honey range. Contact us for current pricing and to choose your bottle flavors and box color.",
     "image": {
-      "url": "/images/honey-gift-box-4bottle.jpeg",
+      "url": "https://ihp.ind.in/images/honey-gift-box-4bottle.jpeg",
       "alt": "OJAS Himalayan Honey Gift Box holding four 125g honey bottles, shown in pastel color options"
     }
   },
@@ -509,7 +520,7 @@
     ],
     "content": "Our single-bottle OJAS Himalayan Honey Gift Box holds one 125g honey bottle in a rigid magnetic-closure box with a matte, gold-foil finish. Available in four pastel color options: Mint Green, Lavender, Peach, and Sage Beige. A neat, elegant option for individual gifting. Contact us for current pricing and to choose your honey flavor and box color.",
     "image": {
-      "url": "/images/honey-gift-box-single.jpeg",
+      "url": "https://ihp.ind.in/images/honey-gift-box-single.jpeg",
       "alt": "OJAS single 125g Himalayan Honey premium gift box, shown in pastel color options"
     }
   },
@@ -526,7 +537,7 @@
     ],
     "content": "Our 'Sweetness of Himalayas' gift caddy is a decorative Pichwai-style wooden box holding two jars of specialty roasted/coated nuts, tied with ribbon and tags naming the gift. A popular festive and corporate gifting option. Contact us for current pricing.",
     "image": {
-      "url": "/images/sweetness-of-himalayas.jpeg",
+      "url": "https://ihp.ind.in/images/sweetness-of-himalayas.jpeg",
       "alt": "Sweetness of Himalayas Pichwai-style wooden gift caddy with two jars of specialty nuts"
     }
   },
@@ -654,7 +665,7 @@
     ],
     "content": "Acacia Honey. Light & Delicate | Pure Raw Honey | Naturally Sweet. Price: ₹349 (Regular: ₹599) Weight: 250g Category: Honey. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/acacia%20honey%202-xdABbdAu.jpg",
+      "url": "https://ihp.ind.in/images/acacia-honey.jpeg",
       "alt": "Acacia Honey"
     }
   },
@@ -674,7 +685,7 @@
     ],
     "content": "Ajwain Honey. Digestive Support | Carom Seed Infused | Warm & Aromatic. Price: ₹349 (Regular: ₹599) Weight: 250g Category: Honey. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/ajwain%20honey%202-Cd6m65Ct.jpg",
+      "url": "https://ihp.ind.in/images/ajwain-honey.jpeg",
       "alt": "Ajwain Honey"
     }
   },
@@ -694,7 +705,7 @@
     ],
     "content": "Fennel Honey. Mellow Sweetness | Fennel Infused | Aromatic Flavor. Price: ₹349 (Regular: ₹599) Weight: 250g Category: Honey. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/fennel%20honey%202-DRvwLu1Z.jpg",
+      "url": "https://ihp.ind.in/images/fennel-honey.jpeg",
       "alt": "Fennel Honey"
     }
   },
@@ -714,7 +725,7 @@
     ],
     "content": "Jamun Honey. Deep & Rich | Jamun Blossom | Pure Natural Honey. Price: ₹349 (Regular: ₹599) Weight: 250g Category: Honey. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/jamun%20honey%202-B5GlU1zY.jpg",
+      "url": "https://ihp.ind.in/images/jamun-honey.jpeg",
       "alt": "Jamun Honey"
     }
   },
@@ -734,7 +745,7 @@
     ],
     "content": "Kesar Honey. Golden & Fragrant | Saffron Infused | Premium Quality. Price: ₹549 (Regular: ₹699) Weight: 250g Category: Honey. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/kesar%20honey%202-DWxA3JAt.jpg",
+      "url": "https://ihp.ind.in/images/kesar-honey.jpeg",
       "alt": "Kesar Honey"
     }
   },
@@ -754,7 +765,7 @@
     ],
     "content": "Wild Forest Honey. Wildflower Blend | Rounded Flavor | Natural Sweetness. Price: ₹349 (Regular: ₹599) Weight: 250g Category: Honey. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/mutliflora%20honey-CCt-H1Nv.jpg",
+      "url": "https://ihp.ind.in/images/multiflora-honey.jpeg",
       "alt": "Wild Forest Honey"
     }
   },
@@ -776,7 +787,7 @@
     ],
     "content": "Aroma Therapy Kit Men. Natural Freshness | Lemon Infused | Daily Wellness. Price: ₹1347 (Regular: ₹1925) Category: Aroma Therapy. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/breath%20pure%20lemon-BnhVLv5a.jpg",
+      "url": "https://ihp.ind.in/images/breathe-pure-men.jpeg",
       "alt": "Aroma Therapy Kit Men"
     }
   },
@@ -795,7 +806,7 @@
     ],
     "content": "Aroma Therapy Kit Women. Floral Essence | Rose Infused | Natural Ingredients. Price: ₹1347 (Regular: ₹1925) Category: Aroma Therapy. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/breath%20pure%20rose-Ok2AXsrP.jpg",
+      "url": "https://ihp.ind.in/images/breathe-pure-women.jpeg",
       "alt": "Aroma Therapy Kit Women"
     }
   },
@@ -814,7 +825,7 @@
     ],
     "content": "OJAS Immunity Booster. Herbal Blend | Strengthens Defense | Daily Vitality. Price: ₹420 (Regular: ₹599) Category: Wellness. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/immunity%20booster-vxlLuwRb.jpg",
+      "url": "https://ihp.ind.in/images/immunity-booster.jpeg",
       "alt": "OJAS Immunity Booster"
     }
   },
@@ -833,7 +844,7 @@
     ],
     "content": "OJAS Aloe Vera Juice. Plant-Based | No Added Sugar | Premium Aloe Vera. Price: ₹299 (Regular: ₹399) Weight: 500ml Category: Wellness. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/aloevera%20juice-CCHmSBhF.jpeg",
+      "url": "https://ihp.ind.in/images/aloe-vera-juice.jpeg",
       "alt": "OJAS Aloe Vera Juice"
     }
   },
@@ -852,7 +863,7 @@
     ],
     "content": "OJAS Stevia Powder. Zero Sugar | Zero Calories | 100% Plant-Based Sweetener. Price: ₹249 (Regular: ₹349) Weight: 50g Category: Wellness. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/stevia%20powder-DvGWM5Ps.jpeg",
+      "url": "https://ihp.ind.in/images/stevia-powder.jpeg",
       "alt": "OJAS Stevia Powder"
     }
   },
@@ -907,8 +918,46 @@
     ],
     "content": "Wedding Gift Pack 1. Elegant wedding collection with premium Himalayan products. Price: ₹2999 (Regular: ₹3499) Category: Wedding. Available at https://ihp.ind.in Contact: +91 95600 35488",
     "image": {
-      "url": "https://ihp.ind.in/assets/wedding%20gift%201-DLnK3hFV.jpeg",
+      "url": "https://ihp.ind.in/images/wedding-gift-1.jpeg",
       "alt": "Wedding Gift Pack 1"
+    }
+  },
+  {
+    "id": "product-wedding-gift-2",
+    "topic": "Wedding Gift Pack 2",
+    "keywords": [
+      "wedding gift pack 2",
+      "wedding gift 2",
+      "wedding",
+      "wedding gift",
+      "luxury wedding",
+      "marriage gift",
+      "anniversary",
+      "3499"
+    ],
+    "content": "Wedding Gift Pack 2 (₹3,499, MRP ₹3,999) - A luxurious wedding gift hamper with curated wellness products - ideal for special celebrations. This premium collection features an exquisite selection of Himalayan wellness products and gourmet delicacies, elegantly packaged for maximum impact. Each item represents purity, health, and prosperity. Perfect for prestigious wedding gifts, milestone anniversaries, or significant family celebrations.",
+    "image": {
+      "url": "https://ihp.ind.in/images/wedding-gift-2.jpeg",
+      "alt": "Wedding Gift Pack 2"
+    }
+  },
+  {
+    "id": "ojas-product-brochure",
+    "topic": "OJAS Product Brochure",
+    "keywords": [
+      "ojas brochure",
+      "brochure",
+      "product brochure",
+      "ojas catalog",
+      "ojas catalogue",
+      "product catalog",
+      "product catalogue",
+      "ojas pamphlet"
+    ],
+    "content": "The OJAS Himalayan Herbs product brochure is available as an image. Customers can view the brochure to explore the product collection.",
+    "image": {
+      "url": "https://ihp.ind.in/images/ojas-brochure.png",
+      "alt": "OJAS Himalayan Herbs Product Brochure"
     }
   }
 ]

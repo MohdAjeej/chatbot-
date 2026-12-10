@@ -98,3 +98,79 @@ def reload() -> None:
     """Call after auto_crawl.py runs to pick up freshly crawled content
     without restarting the server."""
     load_knowledge_base()
+
+
+
+def normalize_product_text(value: str) -> str:
+    return " ".join(re.findall(r"\w+", value.casefold()))
+
+
+def find_exact_products(query: str) -> List[Dict[str, Any]]:
+    q = normalize_product_text(query)
+    results = []
+    seen = set()
+
+    aliases = {
+        "product-multiflora-honey": [
+            "multiflora honey", "multiflora"
+        ],
+        "product-breath-pure-lemon": [
+            "breathe pure men", "breath pure lemon"
+        ],
+        "product-breath-pure-rose": [
+            "breathe pure women", "breath pure rose"
+        ],
+        "product-immunity-booster": [
+            "immunity booster"
+        ],
+    }
+
+    generic_honey = q in {
+        "honey", "honeys", "show honey",
+        "show me honey", "honey products",
+        "types of honey", "honey varieties",
+        "show honey products"
+    } or bool(re.search(
+        r"\b(?:all|every)\b.*\bhoney\b", q
+    ))
+
+    for entry in _manual_entries + _auto_entries:
+        entry_id = entry.get("id", "")
+        topic = entry.get("topic", "").strip()
+
+        if not entry_id.startswith("product-") or not topic:
+            continue
+
+        key = normalize_product_text(topic)
+
+        names = [
+            topic,
+            entry_id.removeprefix("product-"),
+            *aliases.get(entry_id, []),
+            *entry.get("aliases", [])
+        ]
+
+        if topic.lower().startswith("ojas "):
+            names.append(topic[5:])
+
+        is_honey = key.endswith(" honey")
+
+        if is_honey:
+            names.append(key.removesuffix(" honey"))
+
+        matched = generic_honey and is_honey
+
+        for name in names:
+            name = normalize_product_text(name)
+
+            if name and re.search(
+                rf"(?<!\w){re.escape(name)}(?!\w)", q
+            ):
+                matched = True
+                break
+
+        if matched and key not in seen:
+            results.append(entry)
+            seen.add(key)
+
+    return results
