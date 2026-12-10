@@ -1,0 +1,762 @@
+[
+  {
+    "id": "clinic-overview",
+    "topic": "About Spreading Smiles",
+    "keywords": [
+      "about",
+      "clinic",
+      "who are you",
+      "spreading smiles",
+      "overview"
+    ],
+    "content": "Spreading Smiles is a modern dental clinic in Noida with over 14 years of experience and 10,000+ patients treated. We offer advanced, gentle, and personalized dental care, transparent pricing with no hidden costs, and emergency dental services. We're rated 5 stars and also treat international patients from the USA, UK, Canada, Australia, UAE, Singapore, and Hong Kong.",
+    "image": null
+  },
+  {
+    "id": "doctor-profile",
+    "topic": "Our Dentist",
+    "keywords": [
+      "doctor",
+      "dentist",
+      "who is the dentist",
+      "qualification",
+      "experience",
+      "swati",
+      "singhal"
+    ],
+    "content": "Dr. Swati S. Singhal is the Chief Dentist and Founder of Spreading Smiles, with over 14 years of clinical excellence. She is known for her gentle, patient-first approach, combining advanced dental technology with compassionate care. She holds a 5.0 patient rating and has treated over 10,000 patients.",
+    "image": null
+  },
+  {
+    "id": "services-general",
+    "topic": "General Dentistry",
+    "keywords": [
+      "general dentistry",
+      "checkup",
+      "cleaning",
+      "preventive care",
+      "routine"
+    ],
+    "content": "We offer routine checkups, cleaning, and preventive care to keep your smile healthy, as part of our general dentistry services.",
+    "image": null
+  },
+  {
+    "id": "services-rootcanal",
+    "topic": "Root Canal Treatment",
+    "keywords": [
+      "root canal",
+      "rct",
+      "tooth pain",
+      "infection",
+      "nerve"
+    ],
+    "content": "Our root canal treatment is a painless procedure to treat infections and preserve your natural tooth. Cost ranges from $60-$150 (approx. ₹5,000-₹12,500), significantly lower than the $650-$1,500 typically charged in the USA, UK, or other countries.",
+    "image": null
+  },
+  {
+    "id": "services-implants",
+    "topic": "Dental Implants",
+    "keywords": [
+      "implant",
+      "implants",
+      "missing tooth",
+      "replace tooth",
+      "false tooth"
+    ],
+    "content": "We provide permanent, natural-looking dental implants to replace missing teeth. A single tooth implant costs $350-$700, and full mouth implants cost $5,000-$10,000 — up to 80% cheaper than in the USA, UK, Australia, Canada, or other countries.",
+    "image": null
+  },
+  {
+    "id": "services-braces",
+    "topic": "Braces & Aligners",
+    "keywords": [
+      "braces",
+      "aligners",
+      "invisible braces",
+      "orthodontic",
+      "crooked teeth",
+      "straighten teeth"
+    ],
+    "content": "We offer modern orthodontic solutions, including clear/invisible aligners, for perfectly aligned teeth. Clear aligner treatment costs $1,500-$4,000, compared to $3,500-$8,000 internationally.",
+    "image": null
+  },
+  {
+    "id": "services-whitening",
+    "topic": "Teeth Whitening",
+    "keywords": [
+      "whitening",
+      "white teeth",
+      "stains",
+      "bright smile",
+      "cosmetic"
+    ],
+    "content": "We offer safe and effective teeth whitening treatments for a brighter smile. Our teeth whitening is one of our most popular treatments, with patients reporting excellent results in a clean, modern clinic environment.",
+    "image": null
+  },
+  {
+    "id": "services-smile-designing",
+    "topic": "Smile Designing",
+    "keywords": [
+      "smile design",
+      "smile makeover",
+      "smile transformation"
+    ],
+    "content": "We offer customized smile transformations tailored to your personality and facial features, combining multiple cosmetic treatments for a complete smile makeover.",
+    "image": null
+  },
+  {
+    "id": "services-pediatric",
+    "topic": "Pediatric Dentistry",
+    "keywords": [
+      "kids",
+      "children",
+      "pediatric",
+      "child dentist",
+      "baby teeth"
+    ],
+    "content": "We provide gentle, child-friendly dental care in a comfortable environment. Dr. Swati is known for being especially gentle and patient with children, making us a popular choice for family dental care.",
+    "image": null
+  },
+  {
+    "id": "services-cosmetic",
+    "topic": "Cosmetic Dentistry",
+    "keywords": [
+      "cosmetic dentistry",
+      "veneers",
+      "bonding",
+      "aesthetic"
+    ],
+    "content": "We enhance smiles with veneers, bonding, and other aesthetic dental treatments. Dental veneers cost $120-$300 per tooth, compared to $900-$2,500 in the USA, UK, and other countries.",
+    "image": null
+  },
+  {
+    "id": "pricing-crowns",
+    "topic": "Dental Crown Pricing",
+    "keywords": [
+      "crown",
+      "crowns",
+      "cap",
+      "dental crown cost"
+    ],
+    "content": "A dental crown at our clinic costs $120-$250, compared to $900-$3,000 internationally — a significant saving without compromising on quality.",
+    "image": null
+  },
+  {
+    "id": "pricing-wisdom-tooth",
+    "topic": "Wisdom Tooth Removal",
+    "keywords": [
+      "wisdom tooth",
+      "wisdom teeth removal",
+      "extraction"
+    ],
+    "content": "Wisdom tooth removal at our clinic costs $40-$150, compared to $250-$1,000 internationally.",
+    "image": null
+  },
+  {
+    "id": "pricing-full-mouth",
+    "topic": "Full Mouth Rehabilitation",
+    "keywords": [
+      "full mouth",
+      "rehabilitation",
+      "smile reconstruction",
+      "complete smile"
+    ],
+    "content": "Complete smile reconstruction / full mouth rehabilitation costs $5,000-$12,000 at our clinic, compared to $25,000-$80,000 internationally.",
+    "image": null
+  },
+  {
+    "id": "clinic-hours-location",
+    "topic": "Clinic Hours & Location",
+    "keywords": [
+      "hours",
+      "timing",
+      "open",
+      "location",
+      "address",
+      "where are you"
+    ],
+    "content": "We are open Monday-Saturday, 10:00 AM to 8:00 PM. Sunday is by appointment only. We're located at Wave City Centre, Sector 25, Noida, Uttar Pradesh, India.",
+    "image": null
+  },
+  {
+    "id": "clinic-contact",
+    "topic": "Contact Information",
+    "keywords": [
+      "contact",
+      "phone",
+      "call",
+      "whatsapp",
+      "email",
+      "book appointment"
+    ],
+    "content": "You can reach us by phone or WhatsApp at +91 95600 35488, or book an appointment through our website contact form. We offer same-day appointments, emergency dental services, and a free consultation for new patients.",
+    "image": null
+  },
+  {
+    "id": "international-patients",
+    "topic": "International Patients",
+    "keywords": [
+      "international",
+      "foreign patients",
+      "abroad",
+      "travel",
+      "dental tourism"
+    ],
+    "content": "We regularly treat international patients from the USA, UK, Canada, Australia, UAE, Singapore, and Hong Kong, who save up to 80% on dental treatments compared to their home countries while enjoying the same quality of care.",
+    "image": null
+  },
+  {
+    "id": "why-choose-us",
+    "topic": "Why Choose Us",
+    "keywords": [
+      "why choose",
+      "insurance",
+      "payment",
+      "emergency"
+    ],
+    "content": "Same-day appointments are available, along with emergency dental services, accepted insurance, easy payment options, and a free consultation for new patients.",
+    "image": null
+  },
+  {
+    "id": "ojas-founder",
+    "topic": "OJAS Founder",
+    "keywords": [
+      "founder",
+      "ceo",
+      "who makes ojas",
+      "swati singhal"
+    ],
+    "content": "Dr. Swati Singhal is the Founder & CEO of OJAS Himalayan Herbs. Inspired by the purity of the Himalayas, she leads the brand with a focus on ethical sourcing, holistic healing, and product authenticity, blending traditional Ayurvedic knowledge with modern research.",
+    "image": null
+  },
+  {
+    "id": "ojas-ingredients",
+    "topic": "Key Ayurvedic Ingredients",
+    "keywords": [
+      "ginger",
+      "turmeric",
+      "ashwagandha",
+      "cinnamon",
+      "lavender",
+      "ingredients",
+      "herbs used"
+    ],
+    "content": "Our products are formulated with key Ayurvedic ingredients including Ginger (digestion, immunity, anti-inflammatory), Turmeric (anti-inflammatory, joint health), Ashwagandha (stress relief, stamina, hormonal balance), Cinnamon (blood sugar regulation, heart health), Lavender (stress relief, better sleep), Lemon (detox, immunity), Kalonji/Black Seed (immunity, metabolism), and Black Pepper (digestion, nutrient absorption).",
+    "image": null
+  },
+  {
+    "id": "offer-referral-program",
+    "topic": "Refer a Smile Referral Program",
+    "keywords": [
+      "refer",
+      "referral",
+      "refer a friend",
+      "refer someone",
+      "referral program",
+      "refer a smile",
+      "earn a smile",
+      "bring a friend",
+      "invite a friend",
+      "recommend us",
+      "reward for referring",
+      "gift for referral",
+      "earn reward",
+      "spread the word",
+      "tell a friend",
+      "know someone",
+      "get a reward",
+      "get a gift",
+      "what do i get"
+    ],
+    "content": "Our 'Refer a Smile, Earn a Smile' program rewards you for sharing us with friends, family, colleagues, or anyone else. Share our details → they book an appointment → they complete treatment → you earn a gift. Rewards scale with how many people you refer: refer 1 patient and get a ₹2,000 gift voucher, refer 2 and get a smart watch, refer 3 and get a weekend getaway voucher. Terms & conditions apply. Reach us at +91 95600 35488 or visit https://ihp.ind.in/Spreading_Smiles/ to refer someone.",
+    "image": {
+      "url": "/images/refer-a-smile.png",
+      "alt": "Refer a Smile, Earn a Smile — referral program rewards flyer"
+    }
+  },
+  {
+    "id": "offer-hotel-upgrade",
+    "topic": "Complimentary Hotel Upgrade for International Patients",
+    "keywords": [
+      "hotel",
+      "stay",
+      "accommodation",
+      "hotel upgrade",
+      "where to stay",
+      "lodging",
+      "travel accommodation",
+      "upgrade my stay",
+      "recovery stay",
+      "deluxe room"
+    ],
+    "content": "For international and out-of-town patients, we offer a complimentary hotel upgrade with your dental treatment — from a standard room to a deluxe room or better, at carefully selected premium hotel partners, at no extra cost. It's designed to give you a more comfortable stay and faster recovery while you're here for treatment. How it works: you choose your dental treatment, we take care of the rest, you enjoy the complimentary hotel upgrade, and you heal in comfort.",
+    "image": {
+      "url": "/images/hotel-upgrade-offer.png",
+      "alt": "You Travel For Your Smile, We Upgrade Your Stay — complimentary hotel upgrade offer"
+    }
+  },
+  {
+    "id": "offer-family-free-checkup",
+    "topic": "Family Free Consultation Offer",
+    "keywords": [
+      "family offer",
+      "family gets care",
+      "get treated your family",
+      "free consultation family",
+      "bring family",
+      "family checkup",
+      "spouse checkup",
+      "family member free",
+      "free checkup for family",
+      "family free consultation",
+      "bring my mom",
+      "bring my dad",
+      "my wife",
+      "my husband",
+      "my parent",
+      "my spouse",
+      "my sibling",
+      "come with me",
+      "bring along"
+    ],
+    "content": "With our 'Get Treated, Your Family Gets Care' offer, when you complete any dental treatment with us, one family member — your spouse, parent, child, sibling, or any relative — gets a completely FREE consultation & check-up. This includes a detailed oral examination, a digital X-ray (if required), an oral health report, and expert advice with a treatment plan, all at no cost.",
+    "image": {
+      "url": "/images/family-free-checkup-offer.png",
+      "alt": "Your Smile, Our Promise — get treated, your family gets a free consultation and check-up"
+    }
+  },
+  {
+    "id": "offer-smile-for-a-smile",
+    "topic": "Smile For A Smile Charity Campaign",
+    "keywords": [
+      "smile for a smile",
+      "underprivileged children",
+      "charity",
+      "children free dental care",
+      "give back",
+      "social impact",
+      "campaign impact",
+      "smile impact certificate",
+      "donate",
+      "charitable",
+      "help children",
+      "changing lives"
+    ],
+    "content": "Through our 'Smile For A Smile' initiative, one smile can change three more: for every dental treatment you choose with us, 3 underprivileged children receive free dental care (a check-up, oral hygiene education, dental cleaning where included, basic treatment as clinically needed, and a healthy smile kit). You'll receive a personalized Smile Impact Certificate showing your impact. So far the campaign has supported 128+ international patients and treated 384+ children (updated monthly).",
+    "image": {
+      "url": "/images/smile-for-a-smile-campaign.png",
+      "alt": "Smile For A Smile — for every treatment you choose, 3 underprivileged children receive free dental care"
+    }
+  },
+  {
+    "id": "ojas-contact",
+    "topic": "OJAS Contact & Location",
+    "keywords": [
+      "ojas contact",
+      "ojas phone",
+      "ojas email",
+      "ojas address",
+      "wholesale",
+      "distributor"
+    ],
+    "content": "OJAS Himalayan Herbs is based in Sector 32, Wave City Center, Noida, Uttar Pradesh, 201301 (Delhi-NCR), and ships products across the globe. Contact by phone at +91-9560035488, Monday-Friday 8:30 AM-5:30 PM. For partnerships, collaborations, bulk orders, or distributorship inquiries, contact Dr. Swati directly via the website contact form.",
+    "image": null
+  },
+  {
+    "id": "product-acacia-honey",
+    "topic": "Acacia Honey",
+    "keywords": [
+      "acacia",
+      "acacia honey",
+      "light honey",
+      "delicate honey",
+      "raw honey",
+      "pure honey",
+      "349"
+    ],
+    "content": "Acacia Honey (₹349, MRP ₹599) - Light & Delicate | Pure Raw Honey | Naturally Sweet | 250g. Acacia Honey is a premium quality raw honey sourced from the pristine Himalayan valleys. Known for its light, delicate flavor and slow crystallization properties, this pure honey maintains its liquid form longer than other varieties. Rich in natural antioxidants and nutrients, perfect for daily consumption, sweetening beverages, or as a natural remedy for digestive wellness.",
+    "image": {
+      "url": "/images/acacia-honey.jpeg",
+      "alt": "Acacia Honey"
+    }
+  },
+  {
+    "id": "product-ajwain-honey",
+    "topic": "Ajwain Honey",
+    "keywords": [
+      "ajwain",
+      "ajwain honey",
+      "digestive",
+      "carom seed",
+      "infused honey",
+      "aromatic",
+      "349"
+    ],
+    "content": "Ajwain Honey (₹349, MRP ₹599) - Digestive Support | Carom Seed Infused | Warm & Aromatic | 250g. Ajwain Honey combines the therapeutic benefits of pure Himalayan honey with the digestive properties of carom seeds (ajwain). This unique infusion aids digestion, relieves gas and bloating, and supports respiratory health. Perfect for those seeking natural digestive support, can be consumed directly or mixed with warm water.",
+    "image": {
+      "url": "/images/ajwain-honey.jpeg",
+      "alt": "Ajwain Honey"
+    }
+  },
+  {
+    "id": "product-fennel-honey",
+    "topic": "Fennel Honey",
+    "keywords": [
+      "fennel",
+      "fennel honey",
+      "mellow",
+      "aromatic",
+      "saunf honey",
+      "infused",
+      "349"
+    ],
+    "content": "Fennel Honey (₹349, MRP ₹599) - Mellow Sweetness | Fennel Infused | Aromatic Flavor | 250g. Fennel Honey is a delightful fusion of pure Himalayan honey infused with aromatic fennel seeds. This combination offers a mellow sweetness with distinctive aromatic notes that soothe the digestive system and freshen breath naturally. Perfect for after-meal consumption, rich in antioxidants and natural compounds.",
+    "image": {
+      "url": "/images/fennel-honey.jpeg",
+      "alt": "Fennel Honey"
+    }
+  },
+  {
+    "id": "product-jamun-honey",
+    "topic": "Jamun Honey",
+    "keywords": [
+      "jamun",
+      "jamun honey",
+      "blackberry",
+      "dark honey",
+      "rich honey",
+      "blood sugar",
+      "349"
+    ],
+    "content": "Jamun Honey (₹349, MRP ₹599) - Deep & Rich | Jamun Blossom | Pure Natural Honey | 250g. Jamun Honey is collected from the blossoms of the Indian blackberry tree. This monofloral honey is particularly valued in Ayurveda for its potential benefits in supporting healthy blood sugar levels and overall metabolic wellness. The dark amber color and robust taste make it a favorite among honey connoisseurs.",
+    "image": {
+      "url": "/images/jamun-honey.jpeg",
+      "alt": "Jamun Honey"
+    }
+  },
+  {
+    "id": "product-kesar-honey",
+    "topic": "Kesar Honey",
+    "keywords": [
+      "kesar",
+      "kesar honey",
+      "saffron",
+      "saffron honey",
+      "premium honey",
+      "golden",
+      "549"
+    ],
+    "content": "Kesar Honey (₹549, MRP ₹699) - Golden & Fragrant | Saffron Infused | Premium Quality | 250g. Kesar Honey is our premium offering - pure Himalayan honey infused with luxurious saffron strands. This golden elixir combines honey's natural sweetness with saffron's exotic aroma and therapeutic properties. Known for its mood-enhancing and complexion-improving benefits, perfect for special occasions or daily wellness ritual.",
+    "image": {
+      "url": "/images/kesar-honey.jpeg",
+      "alt": "Kesar Honey"
+    }
+  },
+  {
+    "id": "product-multiflora-honey",
+    "topic": "Wild Forest Honey",
+    "keywords": [
+      "multiflora",
+      "wild forest",
+      "wildflower",
+      "forest honey",
+      "natural honey",
+      "multifloral",
+      "349"
+    ],
+    "content": "Wild Forest Honey (₹349, MRP ₹599) - Wildflower Blend | Rounded Flavor | Natural Sweetness | 250g. Wild Forest Honey is nature's perfect blend - collected from multiple wildflower sources across the pristine Himalayan forests. This multifloral honey offers a complex, rounded flavor profile that changes subtly with each season's bloom. Rich in diverse nutrients, enzymes, and antioxidants from various floral sources.",
+    "image": {
+      "url": "/images/multiflora-honey.jpeg",
+      "alt": "Wild Forest Honey"
+    }
+  },
+  {
+    "id": "product-breathe-pure-men",
+    "topic": "Aroma Therapy Kit Men",
+    "keywords": [
+      "breathe pure",
+      "aroma therapy",
+      "men",
+      "lemon",
+      "respiratory",
+      "wellness kit",
+      "1347"
+    ],
+    "content": "Aroma Therapy Kit Men (₹1,347, MRP ₹1,925) - Natural Freshness | Lemon Infused | Daily Wellness. The Aroma Therapy Kit for Men is a comprehensive wellness package featuring lemon-infused products designed specifically for men's daily grooming and wellness needs. Combines refreshing properties of lemon with Himalayan herbal ingredients to provide natural freshness, energy, and vitality. Developed using CSIR-IHBT Palampur technology.",
+    "image": {
+      "url": "/images/breathe-pure-men.jpeg",
+      "alt": "Aroma Therapy Kit Men"
+    }
+  },
+  {
+    "id": "product-breathe-pure-women",
+    "topic": "Aroma Therapy Kit Women",
+    "keywords": [
+      "breathe pure",
+      "aroma therapy",
+      "women",
+      "rose",
+      "floral",
+      "wellness kit",
+      "1347"
+    ],
+    "content": "Aroma Therapy Kit Women (₹1,347, MRP ₹1,925) - Floral Essence | Rose Infused | Natural Ingredients. The Aroma Therapy Kit for Women is an elegant collection of rose-infused wellness products designed to enhance natural beauty and promote holistic wellness. Each product is crafted with premium Himalayan ingredients and rose extracts to provide gentle, effective care. Supports skin health, respiratory wellness, and emotional balance.",
+    "image": {
+      "url": "/images/breathe-pure-women.jpeg",
+      "alt": "Aroma Therapy Kit Women"
+    }
+  },
+  {
+    "id": "product-immunity-booster",
+    "topic": "Ojas Immunity Booster",
+    "keywords": [
+      "immunity",
+      "immunity booster",
+      "herbal",
+      "defense",
+      "vitality",
+      "ayurvedic",
+      "420"
+    ],
+    "content": "Ojas Immunity Booster (₹420, MRP ₹599) - Herbal Blend | Strengthens Defense | Daily Vitality. A powerful herbal blend formulated to strengthen your body's natural defense system. Drawing from ancient Ayurvedic wisdom and modern nutritional science, this supplement combines potent Himalayan herbs known for their immune-supporting properties. Perfect for daily use, especially during seasonal changes. Developed using CSIR-IHBT Palampur technology.",
+    "image": {
+      "url": "/images/immunity-booster.jpeg",
+      "alt": "Ojas Immunity Booster"
+    }
+  },
+  {
+    "id": "product-aloe-vera-juice",
+    "topic": "OJAS Aloe Vera Juice",
+    "keywords": [
+      "aloe vera",
+      "aloe juice",
+      "plant based",
+      "no sugar",
+      "wellness drink",
+      "299"
+    ],
+    "content": "OJAS Aloe Vera Juice (₹299, MRP ₹399) - Plant-Based | No Added Sugar | Premium Aloe Vera | 500ml. Crafted using Premium Aloe Vera (Aloe barbadensis Miller) and developed using CSIR-IHBT Palampur technology. 100% plant-based with no added sugar, no artificial flavours, and no artificial colours. Enjoy 30ml once or twice daily - drink directly or mix with water. Refrigerate after opening.",
+    "image": null
+  },
+  {
+    "id": "product-stevia-powder",
+    "topic": "OJAS Stevia Powder",
+    "keywords": [
+      "stevia",
+      "sweetener",
+      "zero sugar",
+      "zero calories",
+      "plant based",
+      "natural sweetener",
+      "249"
+    ],
+    "content": "OJAS Stevia Powder (₹249, MRP ₹349) - Zero Sugar | Zero Calories | 100% Plant-Based Sweetener | 50g. A 100% plant-based sweetener derived from the Stevia rebaudiana plant, offering a natural alternative to regular sugar. Perfect for those looking to reduce added sugar intake. Significantly sweeter than regular sugar, so only a small quantity is needed. Ideal for tea, coffee, smoothies, yogurt, oatmeal. Developed using CSIR-IHBT Palampur technology.",
+    "image": null
+  },
+  {
+    "id": "gift-honey-pack",
+    "topic": "Honey Gift Pack",
+    "keywords": [
+      "honey gift pack",
+      "family pack",
+      "gift",
+      "honey variety",
+      "sampler",
+      "799"
+    ],
+    "content": "Honey Gift Pack (₹799, MRP ₹1,023) - Family Pack with 6 varieties of 125g each: Acacia Honey, Fennel Infused Honey, Kesar Infused Honey, Jamun Honey, Wild Forest Honey, and Ajwain Infused Honey. Perfect for families who want to explore different honey varieties or as an elegant gift for honey enthusiasts. Each variety offers unique flavors and wellness benefits.",
+    "image": {
+      "url": "/images/honey-gift-box-4bottle.jpeg",
+      "alt": "Honey Gift Pack"
+    }
+  },
+  {
+    "id": "gift-himalayan-collection",
+    "topic": "Premium Himalayan Collection",
+    "keywords": [
+      "himalayan collection",
+      "premium gift",
+      "wellness hamper",
+      "breathe pure",
+      "immunity",
+      "1899"
+    ],
+    "content": "Premium Himalayan Collection (₹1,899, MRP ₹2,199) - Includes Breathe Pure (1), Immunity Booster (1), Honey (250g), and Gulaal (1 packet). A comprehensive wellness hamper featuring our finest products for holistic health. Perfect for corporate gifting, special occasions, or as a thoughtful gesture for loved ones. Each product represents the best of Himalayan wellness traditions.",
+    "image": {
+      "url": "/images/deluxe-wellness-hamper.jpeg",
+      "alt": "Premium Himalayan Collection"
+    }
+  },
+  {
+    "id": "gift-pure-honey-set",
+    "topic": "Pure Honey Gift Set",
+    "keywords": [
+      "pure honey",
+      "honey set",
+      "gift set",
+      "raw honey",
+      "celebration",
+      "799"
+    ],
+    "content": "Pure Honey Gift Set (₹799, MRP ₹999) - Our purest raw honey presented in an elegant gifting set for any celebration. Features carefully selected varieties of unprocessed, pure honey that capture the essence of Himalayan flora. Each jar contains honey rich in natural enzymes, antioxidants, and nutrients. Beautiful packaging makes this set ideal for weddings, anniversaries, festivals, or corporate gifting.",
+    "image": {
+      "url": "/images/honey-gift-box-single.jpeg",
+      "alt": "Pure Honey Gift Set"
+    }
+  },
+  {
+    "id": "gift-token-of-love",
+    "topic": "Token of Love",
+    "keywords": [
+      "token of love",
+      "love gift",
+      "wellness gift",
+      "care package",
+      "festival gift",
+      "1199"
+    ],
+    "content": "Token of Love (₹1,199, MRP ₹1,399) - Includes Breathe Pure (1), Honey (125g), Immunity Boosters (7 sachets), and Gulaal (1 packet). A heartfelt wellness hamper designed to express care and affection through the gift of health. Perfect for expressing love to family, friends, or colleagues. Ideal for festivals, celebrations, or simply to show someone you care about their wellbeing.",
+    "image": {
+      "url": "/images/token-of-love-box.jpeg",
+      "alt": "Token of Love"
+    }
+  },
+  {
+    "id": "gift-sweetness-himalayas",
+    "topic": "Sweetness of Himalayas",
+    "keywords": [
+      "sweetness",
+      "cashews",
+      "almonds",
+      "gujhiya",
+      "premium gift",
+      "festival",
+      "3100"
+    ],
+    "content": "Sweetness of Himalayas (₹3,100, MRP ₹3,600) - Includes Honey (250g), Honey Almonds (250g), Roasted Cashew (250g), and Holi Special Gujhiya (250g). A deluxe collection celebrating the natural sweetness and premium quality of Himalayan products. Perfect for festival gifting, especially during Holi celebrations, or as a premium gift for food enthusiasts. Ideal choice for corporate gifting or special family celebrations.",
+    "image": {
+      "url": "/images/festive-cashew-honey-caddy.jpeg",
+      "alt": "Sweetness of Himalayas"
+    }
+  },
+  {
+    "id": "gift-herbal-wellness",
+    "topic": "Herbal Wellness Gift Pack",
+    "keywords": [
+      "herbal",
+      "ayurvedic",
+      "herbs",
+      "wellness gift",
+      "natural",
+      "549"
+    ],
+    "content": "Herbal Wellness Gift Pack (₹549, MRP ₹699) - A blend of everyday Ayurvedic herbs, curated as a wellness gift for family and friends. This thoughtfully curated collection features traditional herbs known for their therapeutic properties, presented in an elegant gift format. Each herb is sourced from the Himalayan region and processed to retain maximum potency. Ideal for health-conscious friends and family.",
+    "image": {
+      "url": "/images/wellness-gift-hamper.jpeg",
+      "alt": "Herbal Wellness Gift Pack"
+    }
+  },
+  {
+    "id": "gift-honey-rose",
+    "topic": "Honey with Rose Gift Pack",
+    "keywords": [
+      "honey rose",
+      "rose honey",
+      "floral honey",
+      "romantic gift",
+      "special occasion",
+      "599"
+    ],
+    "content": "Honey with Rose Gift Pack (₹599, MRP ₹749) - Raw honey infused with rose, presented in a delicate gift pack for special occasions. This luxurious combination creates a floral, aromatic honey perfect for celebrations. The subtle rose essence adds elegance while maintaining honey's natural benefits. Known for skin-nourishing and mood-uplifting properties. Ideal for weddings, anniversaries, or romantic occasions.",
+    "image": {
+      "url": "/images/honey-variety-basket.jpeg",
+      "alt": "Honey with Rose Gift Pack"
+    }
+  },
+  {
+    "id": "gift-deluxe-collection",
+    "topic": "Premium Himalayan Collection Deluxe",
+    "keywords": [
+      "deluxe",
+      "luxury hamper",
+      "premium collection",
+      "vip gift",
+      "corporate",
+      "4500"
+    ],
+    "content": "Premium Himalayan Collection Deluxe (₹4,500, MRP ₹4,999) - Includes Breathe Pure (2), Honey (500g), Honey Almonds (250g), Roasted Cashew (250g), Holi Special Gujhiya (250g). Our most comprehensive wellness and gourmet hamper. Designed for discerning clients and special celebrations. Perfect for major festivals, corporate gifting to VIP clients, or significant family celebrations. Premium quality, beautifully packaged.",
+    "image": {
+      "url": "/images/deluxe-wellness-hamper.jpeg",
+      "alt": "Premium Himalayan Collection Deluxe"
+    }
+  },
+  {
+    "id": "wedding-gift-1",
+    "topic": "Wedding Gift Pack 1",
+    "keywords": [
+      "wedding",
+      "wedding gift",
+      "marriage",
+      "celebration",
+      "new beginnings",
+      "2999"
+    ],
+    "content": "Wedding Gift Pack 1 (₹2,999, MRP ₹3,499) - An elegant wedding gift collection featuring premium Himalayan products - perfect for celebrating new beginnings. This premium hamper features a selection of our finest wellness and gourmet products, beautifully arranged to honor the special occasion. Perfect for blessing a new couple with health, happiness, and prosperity. Ideal for wedding ceremonies, engagement celebrations, or anniversary milestones.",
+    "image": null
+  },
+  {
+    "id": "wedding-gift-2",
+    "topic": "Wedding Gift Pack 2",
+    "keywords": [
+      "wedding",
+      "wedding gift",
+      "luxury wedding",
+      "marriage gift",
+      "anniversary",
+      "3499"
+    ],
+    "content": "Wedding Gift Pack 2 (₹3,499, MRP ₹3,999) - A luxurious wedding gift hamper with curated wellness products - ideal for special celebrations. This premium collection features an exquisite selection of Himalayan wellness products and gourmet delicacies, elegantly packaged for maximum impact. Each item represents purity, health, and prosperity. Perfect for prestigious wedding gifts, milestone anniversaries, or significant family celebrations.",
+    "image": null
+  },
+  {
+    "id": "ojas-overview",
+    "topic": "About OJAS",
+    "keywords": [
+      "ojas",
+      "about ojas",
+      "himalayan herbs",
+      "who are you",
+      "company",
+      "brand"
+    ],
+    "content": "OJAS Himalayan Herbs offers premium Ayurvedic wellness products crafted with authentic Himalayan herbs and honey. Our products are developed using technology from CSIR–Institute of Himalayan Bioresource Technology (CSIR–IHBT), Palampur. We specialize in pure raw honey varieties, herbal wellness products, and premium gift hampers. All our products are 100% plant-based, natural, and free from artificial additives.",
+    "image": null
+  },
+  {
+    "id": "honey-varieties",
+    "topic": "Honey Varieties",
+    "keywords": [
+      "honey types",
+      "honey varieties",
+      "which honey",
+      "honey options",
+      "types of honey"
+    ],
+    "content": "We offer 6 premium honey varieties: Acacia Honey (Light & Delicate, ₹349), Ajwain Honey (Digestive Support, ₹349), Fennel Honey (Mellow & Aromatic, ₹349), Jamun Honey (Deep & Rich, ₹349), Kesar Honey (Premium Saffron Infused, ₹549), and Wild Forest Honey (Wildflower Blend, ₹349). All are 250g, pure, raw, and sourced from pristine Himalayan valleys. Each variety offers unique flavors and wellness benefits.",
+    "image": null
+  },
+  {
+    "id": "product-prices",
+    "topic": "Product Prices",
+    "keywords": [
+      "price",
+      "cost",
+      "how much",
+      "pricing",
+      "rate",
+      "rates"
+    ],
+    "content": "Honey (250g): ₹349-₹549 | Aroma Therapy Kits: ₹1,347 | Immunity Booster: ₹420 | Aloe Vera Juice (500ml): ₹299 | Stevia Powder (50g): ₹249 | Honey Gift Pack: ₹799 | Gift Hampers: ₹549-₹4,500 | Wedding Gifts: ₹2,999-₹3,499. All prices include significant discounts from MRP. We offer premium Himalayan wellness products at competitive prices with free delivery on orders above certain amounts.",
+    "image": null
+  }
+]

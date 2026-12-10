@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chatbot Test Page</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 700px;
+      margin: 60px auto;
+      padding: 0 20px;
+      color: #1e293b;
+    }
+    h1 { color: #0f766e; }
+  </style>
+</head>
+<body>
+  <h1>Spreading Smile / OJAS — Chatbot Test Page</h1>
+  <p>This is just a plain test page to try out the chat widget before it goes on the real WordPress site.</p>
+  <p>Look for the <strong>"Chat with us"</strong> button in the bottom-right corner. Click it and ask something like:</p>
+  <ul>
+    <li>"How much does teeth whitening cost?"</li>
+    <li>"What's the price of the Immunity Booster?"</li>
+    <li>"What are your clinic hours?"</li>
+  </ul>
+
+  <!-- Widget styling -->
+  <link rel="stylesheet" href="chat-widget.css" />
+
+  <!-- Widget script — points at your LOCAL backend for testing -->
+  <script
+    src="chat-widget.js"
+    data-backend-url="http://localhost:3001/api"
+    data-label="Chat with us"
+  ></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+================================================================================
+CUSTOMER CONVERSATION MONITORING - QUICK START GUIDE
+================================================================================
+
+आपको दूसरी Website में सिर्फ यह Token देना है:
+--------------------------------------------------------------------------------
+
+TOKEN: xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18
+
+--------------------------------------------------------------------------------
+Production API URL:
+--------------------------------------------------------------------------------
+
+https://ihp.ind.in/chatbot-api/monitoring
+
+--------------------------------------------------------------------------------
+Complete Endpoints:
+--------------------------------------------------------------------------------
+
+1. Conversations List:
+   https://ihp.ind.in/chatbot-api/monitoring/conversations?page=1&per_page=20
+
+2. Conversation Detail:
+   https://ihp.ind.in/chatbot-api/monitoring/conversations/{id}
+
+3. Statistics:
+   https://ihp.ind.in/chatbot-api/monitoring/stats
+
+4. Products:
+   https://ihp.ind.in/chatbot-api/monitoring/products
+
+--------------------------------------------------------------------------------
+कैसे Use करें:
+--------------------------------------------------------------------------------
+
+सभी API requests में यह header भेजें:
+
+Authorization: Bearer xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18
+
+--------------------------------------------------------------------------------
+Example - JavaScript में:
+--------------------------------------------------------------------------------
+
+const TOKEN = 'xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18';
+const API_BASE = 'https://ihp.ind.in/chatbot-api/monitoring';
+
+async function getConversations() {
+    const response = await fetch(`${API_BASE}/conversations?page=1&per_page=20`, {
+        headers: {
+            'Authorization': `Bearer ${TOKEN}`
+        }
+    });
+    return await response.json();
+}
+
+--------------------------------------------------------------------------------
+Example - PHP में (WordPress):
+--------------------------------------------------------------------------------
+
+<?php
+$token = 'xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18';
+$url = 'https://ihp.ind.in/chatbot-api/monitoring/conversations?page=1&per_page=20';
+
+$response = wp_remote_get($url, array(
+    'headers' => array(
+        'Authorization' => 'Bearer ' . $token
+    )
+));
+
+$data = json_decode(wp_remote_retrieve_body($response), true);
+?>
+
+--------------------------------------------------------------------------------
+Ready-to-Use Dashboard:
+--------------------------------------------------------------------------------
+
+File: DASHBOARD-EXAMPLE.html
+
+यह file में एक complete working dashboard है जो:
+✓ सभी conversations को show करता है
+✓ Search कर सकते हैं
+✓ Filter कर सकते हैं (status)
+✓ Pagination है
+✓ Conversation details देख सकते हैं
+✓ Auto-refresh हर 30 seconds में
+
+बस file खोलें browser में!
+
+--------------------------------------------------------------------------------
+Important Files:
+--------------------------------------------------------------------------------
+
+📄 DASHBOARD-EXAMPLE.html          - Working dashboard (open in browser)
+📄 INTEGRATION-GUIDE-HINDI.md      - Complete integration guide (Hindi)
+📄 MONITORING-API-DOCUMENTATION.md - Full technical documentation (English)
+📄 IMPLEMENTATION-COMPLETE.md      - Implementation summary
+📄 test_monitoring_api.py          - Testing script
+
+--------------------------------------------------------------------------------
+Security Note:
+--------------------------------------------------------------------------------
+
+⚠️  IMPORTANT: Token को frontend में directly नहीं डालें!
+
+❌ WRONG:
+<script>
+const TOKEN = 'xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18'; // visible to all
+</script>
+
+✓ CORRECT:
+- Backend से token fetch करें
+- Environment variable में store करें
+- Admin-only pages में use करें
+- PHP proxy बनाएं
+
+--------------------------------------------------------------------------------
+Test Commands:
+--------------------------------------------------------------------------------
+
+PowerShell (Windows):
+$headers = @{ "Authorization" = "Bearer xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18" }
+Invoke-WebRequest -UseBasicParsing -Uri "http://localhost:3001/api/monitoring/stats" -Headers $headers
+
+Bash (Linux/Mac):
+curl -H "Authorization: Bearer xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18" \
+  http://localhost:3001/api/monitoring/stats
+
+--------------------------------------------------------------------------------
+Current Status:
+--------------------------------------------------------------------------------
+
+✅ Backend running on port 3001
+✅ Database: 230 total visitors
+✅ 11 completed onboarding
+✅ 1 active conversation
+✅ 73 product interests
+✅ API fully functional
+✅ Pagination working (10-100 per page)
+✅ Search working
+✅ Filtering working
+✅ Authentication working
+
+--------------------------------------------------------------------------------
+Next Steps:
+--------------------------------------------------------------------------------
+
+1. Test Local Dashboard:
+   - Open DASHBOARD-EXAMPLE.html in browser
+   - Check if conversations load
+   - Try search and filters
+
+2. For Production:
+   - Upload modified files to VPS
+   - Restart backend service
+   - Update DASHBOARD-EXAMPLE.html line 103:
+     Change: const API_BASE = 'http://localhost:3001/api/monitoring';
+     To:     const API_BASE = 'https://ihp.ind.in/chatbot-api/monitoring';
+
+3. Integrate with Your Website:
+   - Use examples from INTEGRATION-GUIDE-HINDI.md
+   - Keep token secure (backend only)
+   - Test thoroughly
+
+================================================================================
+SUMMARY
+================================================================================
+
+आपको बस यह token दूसरी website में add करना है:
+
+xGQYGDZR8bbVeeR2sCvYn-IQ4LbEz7CqYNldvuQ-P18
+
+और यह API call करनी है:
+
+https://ihp.ind.in/chatbot-api/monitoring/conversations
+
+Header में token भेजें और response को display करें!
+
+Working example: DASHBOARD-EXAMPLE.html
+
+================================================================================

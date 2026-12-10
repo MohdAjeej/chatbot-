@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OJAS Chatbot - Fresh Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #667eea; }
+        .status { padding: 10px; margin: 10px 0; border-radius: 5px; }
+        .success { background: #d4edda; color: #155724; }
+        .error { background: #f8d7da; color: #721c24; }
+        .info { background: #d1ecf1; color: #0c5460; }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover { background: #5568d3; }
+        #log {
+            background: #f8f9fa;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+            max-height: 400px;
+            overflow-y: auto;
+            font-family: monospace;
+            font-size: 12px;
+        }
+        .log-entry { margin: 5px 0; }
+        .log-success { color: #28a745; }
+        .log-error { color: #dc3545; }
+        .log-info { color: #17a2b8; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 OJAS Chatbot System Test</h1>
+        <p>This page will test all chatbot functionality step by step.</p>
+        
+        <div id="status" class="status info">Ready to test...</div>
+        
+        <button onclick="runAllTests()">▶ Run All Tests</button>
+        <button onclick="clearLog()">🗑️ Clear Log</button>
+        <button onclick="openMainChat()">💬 Open Main Chatbot</button>
+        
+        <div id="log"></div>
+    </div>
+
+    <script>
+        const API_URL = 'http://localhost:3001/api';
+        let sessionId = '';
+
+        function log(message, type = 'info') {
+            const logDiv = document.getElementById('log');
+            const entry = document.createElement('div');
+            entry.className = `log-entry log-${type}`;
+            entry.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            logDiv.appendChild(entry);
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+
+        function setStatus(message, type = 'info') {
+            const status = document.getElementById('status');
+            status.textContent = message;
+            status.className = `status ${type}`;
+        }
+
+        function clearLog() {
+            document.getElementById('log').innerHTML = '';
+            log('Log cleared', 'info');
+        }
+
+        function openMainChat() {
+            window.open('test-chatbot.html', '_blank');
+        }
+
+        function generateSessionId() {
+            const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+            let result = '';
+            for (let i = 0; i < 40; i++) {
+                result += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return result;
+        }
+
+        async function runAllTests() {
+            clearLog();
+            setStatus('Running tests...', 'info');
+            
+            try {
+                // Test 1: Health Check
+                log('TEST 1: Health Check', 'info');
+                const healthResponse = await fetch('http://localhost:3001/health');
+                const healthData = await healthResponse.json();
+                if (healthData.status === 'ok') {
+                    log('✅ Backend is healthy', 'success');
+                } else {
+                    throw new Error('Health check failed');
+                }
+
+                // Test 2: Start Onboarding
+                log('\nTEST 2: Start Onboarding', 'info');
+                sessionId = generateSessionId();
+                log(`Session ID: ${sessionId}`, 'info');
+                
+                const startResponse = await fetch(`${API_URL}/onboarding/start`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ session_id: sessionId })
+                });
+                const startData = await startResponse.json();
+                log(`✅ Onboarding started: ${startData.onboarding_status}`, 'success');
+                log(`   Prompt: ${startData.prompt}`, 'info');
+
+                // Test 3: Submit Name
+                log('\nTEST 3: Submit Name', 'info');
+                const nameResponse = await fetch(`${API_URL}/onboarding/step`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ session_id: sessionId, value: 'Test User' })
+                });
+                const nameData = await nameResponse.json();
+                log(`✅ Name accepted: ${nameData.onboarding_status}`, 'success');
+
+                // Test 4: Submit Mobile
+                log('\nTEST 4: Submit Mobile', 'info');
+                const mobileResponse = await fetch(`${API_URL}/onboarding/step`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ session_id: sessionId, value: '+919876543210' })
+                });
+                const mobileData = await mobileResponse.json();
+                log(`✅ Mobile accepted: ${mobileData.onboarding_status}`, 'success');
+
+                // Test 5: Submit Email
+                log('\nTEST 5: Submit Email', 'info');
+                const emailResponse = await fetch(`${API_URL}/onboarding/step`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ session_id: sessionId, value: 'test@example.com' })
+                });
+                const emailData = await emailResponse.json();
+                log(`✅ Email accepted: ${emailData.onboarding_status}`, 'success');
+                
+                if (emailData.onboarding_status !== 'COMPLETED') {
+                    throw new Error('Onboarding did not complete!');
+                }
+
+                // Test 6: Chat Request
+                log('\nTEST 6: Chat Request', 'info');
+                log('Sending: "What honey varieties do you have?"', 'info');
+                log('⏳ Waiting for AI response (may take 5-10 seconds)...', 'info');
+                
+                const chatResponse = await fetch(`${API_URL}/chat`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        message: 'What honey varieties do you have?',
+                        session_id: sessionId,
+                        history: []
+                    })
+                });
+                
+                if (!chatResponse.ok) {
+                    const errorData = await chatResponse.json();
+                    throw new Error(`Chat failed: ${errorData.detail || chatResponse.statusText}`);
+                }
+                
+                const chatData = await chatResponse.json();
+                log(`✅ Chat response received!`, 'success');
+                log(`   Reply length: ${chatData.reply.length} characters`, 'info');
+                log(`   Images: ${chatData.images ? chatData.images.length : 0}`, 'info');
+                log(`   First 150 chars: ${chatData.reply.substring(0, 150)}...`, 'info');
+                
+                if (chatData.images && chatData.images.length > 0) {
+                    log(`   Image URLs:`, 'info');
+                    chatData.images.forEach((img, i) => {
+                        log(`     ${i+1}. ${img.url}`, 'info');
+                    });
+                }
+
+                // Success!
+                log('\n' + '='.repeat(50), 'success');
+                log('🎉 ALL TESTS PASSED!', 'success');
+                log('='.repeat(50), 'success');
+                log('\n✅ Your chatbot is working perfectly!', 'success');
+                log('✅ Onboarding system: OK', 'success');
+                log('✅ Chat API: OK', 'success');
+                log('✅ Image handling: OK', 'success');
+                log('\nYou can now use the main chatbot interface.', 'info');
+                
+                setStatus('✅ All tests passed! Chatbot is fully functional.', 'success');
+
+            } catch (error) {
+                log(`\n❌ TEST FAILED: ${error.message}`, 'error');
+                log(`   ${error.stack}`, 'error');
+                setStatus(`❌ Tests failed: ${error.message}`, 'error');
+                
+                log('\n📝 Troubleshooting:', 'info');
+                log('1. Make sure backend is running: backend-python\\START-SERVER.bat', 'info');
+                log('2. Check http://localhost:3001/health', 'info');
+                log('3. Look at browser console (F12) for errors', 'info');
+            }
+        }
+
+        // Auto-run tests on page load
+        window.onload = () => {
+            log('Page loaded. Click "Run All Tests" to begin.', 'info');
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "product-acacia-honey",
+    "topic": "Acacia Honey",
+    "keywords": ["acacia", "acacia honey", "light honey", "delicate honey", "raw honey", "pure honey", "349"],
+    "content": "Acacia Honey (₹349, MRP ₹599) - Light & Delicate | Pure Raw Honey | Naturally Sweet | 250g. Acacia Honey is a premium quality raw honey sourced from the pristine Himalayan valleys. Known for its light, delicate flavor and slow crystallization properties, this pure honey maintains its liquid form longer than other varieties. Rich in natural antioxidants and nutrients, perfect for daily consumption, sweetening beverages, or as a natural remedy for digestive wellness.",
+    "image": {"url": "/images/acacia-honey.jpeg", "alt": "Acacia Honey"}
+  },
+  {
+    "id": "product-ajwain-honey",
+    "topic": "Ajwain Honey",
+    "keywords": ["ajwain", "ajwain honey", "digestive", "carom seed", "infused honey", "aromatic", "349"],
+    "content": "Ajwain Honey (₹349, MRP ₹599) - Digestive Support | Carom Seed Infused | Warm & Aromatic | 250g. Ajwain Honey combines the therapeutic benefits of pure Himalayan honey with the digestive properties of carom seeds (ajwain). This unique infusion aids digestion, relieves gas and bloating, and supports respiratory health. Perfect for those seeking natural digestive support, can be consumed directly or mixed with warm water.",
+    "image": {"url": "/images/ajwain-honey.jpeg", "alt": "Ajwain Honey"}
+  },
+  {
+    "id": "product-fennel-honey",
+    "topic": "Fennel Honey",
+    "keywords": ["fennel", "fennel honey", "mellow", "aromatic", "saunf honey", "infused", "349"],
+    "content": "Fennel Honey (₹349, MRP ₹599) - Mellow Sweetness | Fennel Infused | Aromatic Flavor | 250g. Fennel Honey is a delightful fusion of pure Himalayan honey infused with aromatic fennel seeds. This combination offers a mellow sweetness with distinctive aromatic notes that soothe the digestive system and freshen breath naturally. Perfect for after-meal consumption, rich in antioxidants and natural compounds.",
+    "image": {"url": "/images/fennel-honey.jpeg", "alt": "Fennel Honey"}
+  },
+  {
+    "id": "product-jamun-honey",
+    "topic": "Jamun Honey",
+    "keywords": ["jamun", "jamun honey", "blackberry", "dark honey", "rich honey", "blood sugar", "349"],
+    "content": "Jamun Honey (₹349, MRP ₹599) - Deep & Rich | Jamun Blossom | Pure Natural Honey | 250g. Jamun Honey is collected from the blossoms of the Indian blackberry tree. This monofloral honey is particularly valued in Ayurveda for its potential benefits in supporting healthy blood sugar levels and overall metabolic wellness. The dark amber color and robust taste make it a favorite among honey connoisseurs.",
+    "image": {"url": "/images/jamun-honey.jpeg", "alt": "Jamun Honey"}
+  },
+  {
+    "id": "product-kesar-honey",
+    "topic": "Kesar Honey",
+    "keywords": ["kesar", "kesar honey", "saffron", "saffron honey", "premium honey", "golden", "549"],
+    "content": "Kesar Honey (₹549, MRP ₹699) - Golden & Fragrant | Saffron Infused | Premium Quality | 250g. Kesar Honey is our premium offering - pure Himalayan honey infused with luxurious saffron strands. This golden elixir combines honey's natural sweetness with saffron's exotic aroma and therapeutic properties. Known for its mood-enhancing and complexion-improving benefits, perfect for special occasions or daily wellness ritual.",
+    "image": {"url": "/images/kesar-honey.jpeg", "alt": "Kesar Honey"}
+  },
+  {
+    "id": "product-multiflora-honey",
+    "topic": "Wild Forest Honey",
+    "keywords": ["multiflora", "wild forest", "wildflower", "forest honey", "natural honey", "multifloral", "349"],
+    "content": "Wild Forest Honey (₹349, MRP ₹599) - Wildflower Blend | Rounded Flavor | Natural Sweetness | 250g. Wild Forest Honey is nature's perfect blend - collected from multiple wildflower sources across the pristine Himalayan forests. This multifloral honey offers a complex, rounded flavor profile that changes subtly with each season's bloom. Rich in diverse nutrients, enzymes, and antioxidants from various floral sources.",
+    "image": {"url": "/images/multiflora-honey.jpeg", "alt": "Wild Forest Honey"}
+  },
+  {
+    "id": "product-breathe-pure-men",
+    "topic": "Aroma Therapy Kit Men",
+    "keywords": ["breathe pure", "aroma therapy", "men", "lemon", "respiratory", "wellness kit", "1347"],
+    "content": "Aroma Therapy Kit Men (₹1,347, MRP ₹1,925) - Natural Freshness | Lemon Infused | Daily Wellness. The Aroma Therapy Kit for Men is a comprehensive wellness package featuring lemon-infused products designed specifically for men's daily grooming and wellness needs. Combines refreshing properties of lemon with Himalayan herbal ingredients to provide natural freshness, energy, and vitality. Developed using CSIR-IHBT Palampur technology.",
+    "image": {"url": "/images/breathe-pure-men.jpeg", "alt": "Aroma Therapy Kit Men"}
+  },
+  {
+    "id": "product-breathe-pure-women",
+    "topic": "Aroma Therapy Kit Women",
+    "keywords": ["breathe pure", "aroma therapy", "women", "rose", "floral", "wellness kit", "1347"],
+    "content": "Aroma Therapy Kit Women (₹1,347, MRP ₹1,925) - Floral Essence | Rose Infused | Natural Ingredients. The Aroma Therapy Kit for Women is an elegant collection of rose-infused wellness products designed to enhance natural beauty and promote holistic wellness. Each product is crafted with premium Himalayan ingredients and rose extracts to provide gentle, effective care. Supports skin health, respiratory wellness, and emotional balance.",
+    "image": {"url": "/images/breathe-pure-women.jpeg", "alt": "Aroma Therapy Kit Women"}
+  },
+  {
+    "id": "product-immunity-booster",
+    "topic": "Ojas Immunity Booster",
+    "keywords": ["immunity", "immunity booster", "herbal", "defense", "vitality", "ayurvedic", "420"],
+    "content": "Ojas Immunity Booster (₹420, MRP ₹599) - Herbal Blend | Strengthens Defense | Daily Vitality. A powerful herbal blend formulated to strengthen your body's natural defense system. Drawing from ancient Ayurvedic wisdom and modern nutritional science, this supplement combines potent Himalayan herbs known for their immune-supporting properties. Perfect for daily use, especially during seasonal changes. Developed using CSIR-IHBT Palampur technology.",
+    "image": {"url": "/images/immunity-booster.jpeg", "alt": "Ojas Immunity Booster"}
+  },
+  {
+    "id": "product-aloe-vera-juice",
+    "topic": "OJAS Aloe Vera Juice",
+    "keywords": ["aloe vera", "aloe juice", "plant based", "no sugar", "wellness drink", "299"],
+    "content": "OJAS Aloe Vera Juice (₹299, MRP ₹399) - Plant-Based | No Added Sugar | Premium Aloe Vera | 500ml. Crafted using Premium Aloe Vera (Aloe barbadensis Miller) and developed using CSIR-IHBT Palampur technology. 100% plant-based with no added sugar, no artificial flavours, and no artificial colours. Enjoy 30ml once or twice daily - drink directly or mix with water. Refrigerate after opening.",
+    "image": null
+  },
+  {
+    "id": "product-stevia-powder",
+    "topic": "OJAS Stevia Powder",
+    "keywords": ["stevia", "sweetener", "zero sugar", "zero calories", "plant based", "natural sweetener", "249"],
+    "content": "OJAS Stevia Powder (₹249, MRP ₹349) - Zero Sugar | Zero Calories | 100% Plant-Based Sweetener | 50g. A 100% plant-based sweetener derived from the Stevia rebaudiana plant, offering a natural alternative to regular sugar. Perfect for those looking to reduce added sugar intake. Significantly sweeter than regular sugar, so only a small quantity is needed. Ideal for tea, coffee, smoothies, yogurt, oatmeal. Developed using CSIR-IHBT Palampur technology.",
+    "image": null
+  },
+  {
+    "id": "gift-honey-pack",
+    "topic": "Honey Gift Pack",
+    "keywords": ["honey gift pack", "family pack", "gift", "honey variety", "sampler", "799"],
+    "content": "Honey Gift Pack (₹799, MRP ₹1,023) - Family Pack with 6 varieties of 125g each: Acacia Honey, Fennel Infused Honey, Kesar Infused Honey, Jamun Honey, Wild Forest Honey, and Ajwain Infused Honey. Perfect for families who want to explore different honey varieties or as an elegant gift for honey enthusiasts. Each variety offers unique flavors and wellness benefits.",
+    "image": {"url": "/images/honey-gift-box-4bottle.jpeg", "alt": "Honey Gift Pack"}
+  },
+  {
+    "id": "gift-himalayan-collection",
+    "topic": "Premium Himalayan Collection",
+    "keywords": ["himalayan collection", "premium gift", "wellness hamper", "breathe pure", "immunity", "1899"],
+    "content": "Premium Himalayan Collection (₹1,899, MRP ₹2,199) - Includes Breathe Pure (1), Immunity Booster (1), Honey (250g), and Gulaal (1 packet). A comprehensive wellness hamper featuring our finest products for holistic health. Perfect for corporate gifting, special occasions, or as a thoughtful gesture for loved ones. Each product represents the best of Himalayan wellness traditions.",
+    "image": {"url": "/images/deluxe-wellness-hamper.jpeg", "alt": "Premium Himalayan Collection"}
+  },
+  {
+    "id": "gift-pure-honey-set",
+    "topic": "Pure Honey Gift Set",
+    "keywords": ["pure honey", "honey set", "gift set", "raw honey", "celebration", "799"],
+    "content": "Pure Honey Gift Set (₹799, MRP ₹999) - Our purest raw honey presented in an elegant gifting set for any celebration. Features carefully selected varieties of unprocessed, pure honey that capture the essence of Himalayan flora. Each jar contains honey rich in natural enzymes, antioxidants, and nutrients. Beautiful packaging makes this set ideal for weddings, anniversaries, festivals, or corporate gifting.",
+    "image": {"url": "/images/honey-gift-box-single.jpeg", "alt": "Pure Honey Gift Set"}
+  },
+  {
+    "id": "gift-token-of-love",
+    "topic": "Token of Love",
+    "keywords": ["token of love", "love gift", "wellness gift", "care package", "festival gift", "1199"],
+    "content": "Token of Love (₹1,199, MRP ₹1,399) - Includes Breathe Pure (1), Honey (125g), Immunity Boosters (7 sachets), and Gulaal (1 packet). A heartfelt wellness hamper designed to express care and affection through the gift of health. Perfect for expressing love to family, friends, or colleagues. Ideal for festivals, celebrations, or simply to show someone you care about their wellbeing.",
+    "image": {"url": "/images/token-of-love-box.jpeg", "alt": "Token of Love"}
+  },
+  {
+    "id": "gift-sweetness-himalayas",
+    "topic": "Sweetness of Himalayas",
+    "keywords": ["sweetness", "cashews", "almonds", "gujhiya", "premium gift", "festival", "3100"],
+    "content": "Sweetness of Himalayas (₹3,100, MRP ₹3,600) - Includes Honey (250g), Honey Almonds (250g), Roasted Cashew (250g), and Holi Special Gujhiya (250g). A deluxe collection celebrating the natural sweetness and premium quality of Himalayan products. Perfect for festival gifting, especially during Holi celebrations, or as a premium gift for food enthusiasts. Ideal choice for corporate gifting or special family celebrations.",
+    "image": {"url": "/images/festive-cashew-honey-caddy.jpeg", "alt": "Sweetness of Himalayas"}
+  },
+  {
+    "id": "gift-herbal-wellness",
+    "topic": "Herbal Wellness Gift Pack",
+    "keywords": ["herbal", "ayurvedic", "herbs", "wellness gift", "natural", "549"],
+    "content": "Herbal Wellness Gift Pack (₹549, MRP ₹699) - A blend of everyday Ayurvedic herbs, curated as a wellness gift for family and friends. This thoughtfully curated collection features traditional herbs known for their therapeutic properties, presented in an elegant gift format. Each herb is sourced from the Himalayan region and processed to retain maximum potency. Ideal for health-conscious friends and family.",
+    "image": {"url": "/images/wellness-gift-hamper.jpeg", "alt": "Herbal Wellness Gift Pack"}
+  },
+  {
+    "id": "gift-honey-rose",
+    "topic": "Honey with Rose Gift Pack",
+    "keywords": ["honey rose", "rose honey", "floral honey", "romantic gift", "special occasion", "599"],
+    "content": "Honey with Rose Gift Pack (₹599, MRP ₹749) - Raw honey infused with rose, presented in a delicate gift pack for special occasions. This luxurious combination creates a floral, aromatic honey perfect for celebrations. The subtle rose essence adds elegance while maintaining honey's natural benefits. Known for skin-nourishing and mood-uplifting properties. Ideal for weddings, anniversaries, or romantic occasions.",
+    "image": {"url": "/images/honey-variety-basket.jpeg", "alt": "Honey with Rose Gift Pack"}
+  },
+  {
+    "id": "gift-deluxe-collection",
+    "topic": "Premium Himalayan Collection Deluxe",
+    "keywords": ["deluxe", "luxury hamper", "premium collection", "vip gift", "corporate", "4500"],
+    "content": "Premium Himalayan Collection Deluxe (₹4,500, MRP ₹4,999) - Includes Breathe Pure (2), Honey (500g), Honey Almonds (250g), Roasted Cashew (250g), Holi Special Gujhiya (250g). Our most comprehensive wellness and gourmet hamper. Designed for discerning clients and special celebrations. Perfect for major festivals, corporate gifting to VIP clients, or significant family celebrations. Premium quality, beautifully packaged.",
+    "image": {"url": "/images/deluxe-wellness-hamper.jpeg", "alt": "Premium Himalayan Collection Deluxe"}
+  },
+  {
+    "id": "wedding-gift-1",
+    "topic": "Wedding Gift Pack 1",
+    "keywords": ["wedding", "wedding gift", "marriage", "celebration", "new beginnings", "2999"],
+    "content": "Wedding Gift Pack 1 (₹2,999, MRP ₹3,499) - An elegant wedding gift collection featuring premium Himalayan products - perfect for celebrating new beginnings. This premium hamper features a selection of our finest wellness and gourmet products, beautifully arranged to honor the special occasion. Perfect for blessing a new couple with health, happiness, and prosperity. Ideal for wedding ceremonies, engagement celebrations, or anniversary milestones.",
+    "image": null
+  },
+  {
+    "id": "wedding-gift-2",
+    "topic": "Wedding Gift Pack 2",
+    "keywords": ["wedding", "wedding gift", "luxury wedding", "marriage gift", "anniversary", "3499"],
+    "content": "Wedding Gift Pack 2 (₹3,499, MRP ₹3,999) - A luxurious wedding gift hamper with curated wellness products - ideal for special celebrations. This premium collection features an exquisite selection of Himalayan wellness products and gourmet delicacies, elegantly packaged for maximum impact. Each item represents purity, health, and prosperity. Perfect for prestigious wedding gifts, milestone anniversaries, or significant family celebrations.",
+    "image": null
+  },
+  {
+    "id": "ojas-overview",
+    "topic": "About OJAS",
+    "keywords": ["ojas", "about ojas", "himalayan herbs", "who are you", "company", "brand"],
+    "content": "OJAS Himalayan Herbs offers premium Ayurvedic wellness products crafted with authentic Himalayan herbs and honey. Our products are developed using technology from CSIR–Institute of Himalayan Bioresource Technology (CSIR–IHBT), Palampur. We specialize in pure raw honey varieties, herbal wellness products, and premium gift hampers. All our products are 100% plant-based, natural, and free from artificial additives.",
+    "image": null
+  },
+  {
+    "id": "honey-varieties",
+    "topic": "Honey Varieties",
+    "keywords": ["honey types", "honey varieties", "which honey", "honey options", "types of honey"],
+    "content": "We offer 6 premium honey varieties: Acacia Honey (Light & Delicate, ₹349), Ajwain Honey (Digestive Support, ₹349), Fennel Honey (Mellow & Aromatic, ₹349), Jamun Honey (Deep & Rich, ₹349), Kesar Honey (Premium Saffron Infused, ₹549), and Wild Forest Honey (Wildflower Blend, ₹349). All are 250g, pure, raw, and sourced from pristine Himalayan valleys. Each variety offers unique flavors and wellness benefits.",
+    "image": null
+  },
+  {
+    "id": "product-prices",
+    "topic": "Product Prices",
+    "keywords": ["price", "cost", "how much", "pricing", "rate", "rates"],
+    "content": "Honey (250g): ₹349-₹549 | Aroma Therapy Kits: ₹1,347 | Immunity Booster: ₹420 | Aloe Vera Juice (500ml): ₹299 | Stevia Powder (50g): ₹249 | Honey Gift Pack: ₹799 | Gift Hampers: ₹549-₹4,500 | Wedding Gifts: ₹2,999-₹3,499. All prices include significant discounts from MRP. We offer premium Himalayan wellness products at competitive prices with free delivery on orders above certain amounts.",
+    "image": null
+  }
+]
